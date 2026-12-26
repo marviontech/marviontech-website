@@ -31,7 +31,7 @@
   <meta property="og:title" content="Enroll Now — MarvionTech | Innovate. Build. Elevate." />
   <meta property="og:description" content="Reserve your online seat in Artificial Intelligence, Data Analysis, AI Automation, Social Media Management, Virtual Assistance, Graphics Design, or Video Editing." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://marviontech.org/enroll.html" />
+  <meta property="og:url" content="https://marviontech.org/enroll" />
   <meta property="og:image" content="https://marviontech.org/favicon.png" />
   <script type="application/ld+json">
   {
@@ -460,14 +460,14 @@
                   <textarea id="learner-goal" rows="3" placeholder="e.g. Transition into a remote job, launch freelance services, or automate my business workflow..." class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark text-navy dark:text-white text-base sm:text-sm focus:outline-none focus:border-electric"></textarea>
                 </div>
 
-                <!-- Policy Agreement -->
+                <!-- Policy Agreement (Direct Links to Terms, Privacy & Refund Pages) -->
                 <label class="flex items-start gap-3 cursor-pointer select-none pt-1">
                   <input required type="checkbox" id="learner-agree" class="mt-1 w-4 h-4 rounded border-slate-300 text-electric focus:ring-electric shrink-0" />
                   <span class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                     I agree to MarvionTech’s
-                    <button type="button" onclick="openHelpModal('terms')" class="font-semibold text-electric dark:text-electric-bright hover:underline">Terms of Service</button>,
-                    <button type="button" onclick="openHelpModal('privacy')" class="font-semibold text-electric dark:text-electric-bright hover:underline">Privacy Policy</button>, and
-                    <button type="button" onclick="openHelpModal('refund')" class="font-semibold text-electric dark:text-electric-bright hover:underline">Refund Policy</button>.
+                    <a href="https://marviontech.org/terms" target="_blank" rel="noopener noreferrer" class="font-semibold text-electric dark:text-electric-bright hover:underline">Terms of Service</a>,
+                    <a href="https://marviontech.org/privacy" target="_blank" rel="noopener noreferrer" class="font-semibold text-electric dark:text-electric-bright hover:underline">Privacy Policy</a>, and
+                    <a href="https://marviontech.org/refund" target="_blank" rel="noopener noreferrer" class="font-semibold text-electric dark:text-electric-bright hover:underline">Refund Policy</a>.
                   </span>
                 </label>
 
@@ -675,14 +675,14 @@
           </ul>
         </div>
 
-        <!-- Help Column (Maintained: About, Terms, Privacy, Refund) -->
+        <!-- Help Column (Direct Links to Terms, Privacy & Refund Pages) -->
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-display font-bold text-white text-xs sm:text-sm uppercase tracking-wider">Help</h4>
           <ul class="space-y-2 text-sm text-slate-400">
             <li><button type="button" onclick="openHelpModal('about')" class="hover:text-electric-bright transition-colors text-left">About MarvionTech</button></li>
-            <li><button type="button" onclick="openHelpModal('terms')" class="hover:text-electric-bright transition-colors text-left">Terms of Service</button></li>
-            <li><button type="button" onclick="openHelpModal('privacy')" class="hover:text-electric-bright transition-colors text-left">Privacy Policy</button></li>
-            <li><button type="button" onclick="openHelpModal('refund')" class="hover:text-electric-bright transition-colors text-left">Refund Policy</button></li>
+            <li><a href="https://marviontech.org/terms" class="hover:text-electric-bright transition-colors">Terms of Service</a></li>
+            <li><a href="https://marviontech.org/privacy" class="hover:text-electric-bright transition-colors">Privacy Policy</a></li>
+            <li><a href="https://marviontech.org/refund" class="hover:text-electric-bright transition-colors">Refund Policy</a></li>
           </ul>
         </div>
 
@@ -745,7 +745,7 @@
   </div>
 
   <!-- ======================================================================= -->
-  <!-- 8. HELP / LEGAL INFO MODAL (About, Terms, Privacy, Refund)              -->
+  <!-- 8. HELP MODAL (About MarvionTech)                                       -->
   <!-- ======================================================================= -->
   <div id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-modal-title" class="modal-backdrop fixed inset-0 z-50 bg-navy-deeper/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4" onclick="backdropClose(event, 'help-modal')">
     <div class="modal-dialog bg-white dark:bg-navy rounded-3xl max-w-2xl w-full p-5 sm:p-8 shadow-2xl border border-transparent dark:border-white/15 relative max-h-[86dvh] overflow-y-auto">
@@ -875,7 +875,7 @@
       }
     ];
 
-    // 2. Maintained Help Section Documents (About, Terms, Privacy, Refund)
+    // 2. Help Modal Document (About MarvionTech)
     const HELP_DOCS = {
       about: {
         tag: 'About Us',
@@ -884,33 +884,6 @@
           'MarvionTech is a 100% online technology and digital skills academy founded on three guiding principles: Innovate, Build, and Elevate.',
           'We bridge the gap between theoretical learning and modern digital work by delivering mentor-led, live virtual courses across Artificial Intelligence, Data Analysis, AI Automation, Social Media Management, Virtual Assistance, Graphics Design, and Video Editing.',
           'Our commitment is straightforward: give learners from every background clear instruction, hands-on portfolio projects, and supportive virtual communities so they can thrive in the global remote economy.'
-        ]
-      },
-      terms: {
-        tag: 'Legal Policy',
-        title: 'Terms of Service',
-        paragraphs: [
-          'By enrolling in any MarvionTech online course or using marviontech.org, you agree to abide by our learner code of conduct, academic integrity standards, and course participation guidelines.',
-          'All curriculum materials, live session recordings, templates, and project frameworks shared within your cohort are intended strictly for personal educational use and may not be resold or redistributed publicly.',
-          'Learners are responsible for ensuring stable internet access and completing scheduled installment payments on time to maintain uninterrupted access to live cohort classes and certification.'
-        ]
-      },
-      privacy: {
-        tag: 'Data Protection',
-        title: 'Privacy Policy',
-        paragraphs: [
-          'MarvionTech respects your privacy and collects only the information necessary to process your enrollment, confirm your cohort placement, and share course schedules—such as your name, email address, and WhatsApp contact.',
-          'We never sell, rent, or trade your personal information to third-party marketers. Communication from MarvionTech is limited to course updates, cohort onboarding, and requested syllabus guides.',
-          'You may request an update or removal of your personal contact details at any time by writing to support@marviontech.org.'
-        ]
-      },
-      refund: {
-        tag: 'Billing & Tuition',
-        title: 'Refund Policy',
-        paragraphs: [
-          'We want every learner to enroll with full confidence. If your schedule changes before your cohort begins, you may request a full refund or a free deferment to the next cohort up to 7 days before the cohort start date.',
-          'Requests submitted less than 7 days before orientation or within the first 3 days of live classes are eligible for a course transfer or cohort deferral, subject to seat availability.',
-          'Once a learner has completed the first week of live instruction and accessed downloadable cohort toolkits, tuition payments become non-refundable. For assistance, contact support@marviontech.org.'
         ]
       }
     };
@@ -1116,16 +1089,21 @@
       updateStepper(1);
     }
 
-    // Pre-select Course from URL Query Parameter (?course=data or ?course=Data%20Analysis)
-    function applyCourseFromUrl() {
+    // Pre-select Course & Format from URL Query Parameters (?course=data & ?format=private)
+    function applyParamsFromUrl() {
       try {
         const params = new URLSearchParams(window.location.search);
         const q = (params.get('course') || '').trim().toLowerCase();
-        if (!q) return;
-        const match = COURSES.find(function (c) {
-          return c.id === q || c.name.toLowerCase() === q;
-        });
-        if (match) selectedCourseId = match.id;
+        if (q) {
+          const match = COURSES.find(function (c) {
+            return c.id === q || c.name.toLowerCase() === q;
+          });
+          if (match) selectedCourseId = match.id;
+        }
+        const fmt = (params.get('format') || '').trim().toLowerCase();
+        if (fmt === 'private') {
+          selectFormat('private');
+        }
       } catch (err) {
         // Ignore URL parsing issues
       }
@@ -1142,7 +1120,7 @@
       document.getElementById('menu-icon-close').classList.add('hidden');
     }
 
-    // Modals (Guide + Maintained Help/Legal Modals)
+    // Modals (Guide + About MarvionTech Modal)
     function setBodyScrollLock(locked) {
       document.body.style.overflow = locked ? 'hidden' : '';
     }
@@ -1193,7 +1171,7 @@
     document.addEventListener('DOMContentLoaded', function () {
       try {
         applyBase64Logos();
-        applyCourseFromUrl();
+        applyParamsFromUrl();
         renderSelectableCourses();
         updateSummaryCard();
 
