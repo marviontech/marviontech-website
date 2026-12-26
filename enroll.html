@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#04153B" />
-  <title>MarvionTech — Innovate. Build. Elevate. | 100% Online Tech &amp; Digital Academy</title>
-  <meta name="description" content="Innovate boldly, build real skills, and elevate your career with MarvionTech. 100% online live courses in Artificial Intelligence, Data Analysis, AI Automation, Social Media Management, Virtual Assistance, Graphics Design, and Video Editing." />
+  <title>Enroll Now — MarvionTech | Innovate. Build. Elevate.</title>
+  <meta name="description" content="Enroll in a 100% online live course at MarvionTech. Choose your course, complete payment, confirm your Cohort, and get onboarded." />
 
-  <!-- 1. Instant Theme Initialization (Prevents Dark/Light Flash) -->
+  <!-- 1. Instant Theme Initialization (Synced with index.html) -->
   <script>
     (function initTheme() {
       try {
@@ -27,11 +27,11 @@
   <link rel="icon" type="image/png" sizes="512x512" href="https://marviontech.org/favicon.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="https://marviontech.org/favicon.png" />
 
-  <!-- 3. Open Graph & Google Search Organization Logo Schema -->
-  <meta property="og:title" content="MarvionTech — Innovate. Build. Elevate." />
-  <meta property="og:description" content="100% online mentor-led courses across Tech, AI, Digital Business, and Creative Media." />
+  <!-- 3. Open Graph & Google Search Organization Schema -->
+  <meta property="og:title" content="Enroll Now — MarvionTech | Innovate. Build. Elevate." />
+  <meta property="og:description" content="Reserve your online seat in Artificial Intelligence, Data Analysis, AI Automation, Social Media Management, Virtual Assistance, Graphics Design, or Video Editing." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://marviontech.org/" />
+  <meta property="og:url" content="https://marviontech.org/enroll.html" />
   <meta property="og:image" content="https://marviontech.org/favicon.png" />
   <script type="application/ld+json">
   {
@@ -122,23 +122,15 @@
     };
   </script>
 
-  <!-- 6. Custom Animations, Responsive Rules & Dark Mode Surfaces -->
+  <!-- 6. Custom Animations, Transitions & Responsive Surfaces -->
   <style>
     @keyframes marquee {
       0% { transform: translateX(0%); }
       100% { transform: translateX(-50%); }
     }
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-8px); }
-    }
     @keyframes pulseOrb {
-      0%, 100% { opacity: 0.45; transform: scale(1); }
-      50% { opacity: 0.72; transform: scale(1.07); }
-    }
-    @keyframes sheenSweep {
-      0% { transform: translateX(-140%) skewX(-20deg); }
-      100% { transform: translateX(240%) skewX(-20deg); }
+      0%, 100% { opacity: 0.42; transform: scale(1); }
+      50% { opacity: 0.7; transform: scale(1.06); }
     }
     @keyframes gradientShift {
       0%, 100% { background-position: 0% 50%; }
@@ -150,9 +142,7 @@
     }
 
     .animate-marquee { display: flex; width: max-content; animation: marquee 32s linear infinite; }
-    .animate-marquee-slow { display: flex; width: max-content; animation: marquee 42s linear infinite; }
-    .animate-marquee:hover, .animate-marquee-slow:hover { animation-play-state: paused; }
-    .animate-float { animation: floatSlow 6.5s ease-in-out infinite; }
+    .animate-marquee:hover { animation-play-state: paused; }
     .animate-orb { animation: pulseOrb 8s ease-in-out infinite; }
     .panel-animate { animation: panelFade 0.34s cubic-bezier(0.22, 1, 0.36, 1); }
 
@@ -172,57 +162,6 @@
       color: transparent;
     }
 
-    .cert-sheen { position: relative; overflow: hidden; }
-    .cert-sheen::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      width: 42%;
-      background: linear-gradient(90deg, transparent, rgba(0, 136, 255, 0.11), transparent);
-      animation: sheenSweep 6.5s ease-in-out infinite;
-      pointer-events: none;
-    }
-
-    /* Scroll Reveal (Safe 16px offsets prevent mobile horizontal clipping) */
-    .reveal, .reveal-left, .reveal-right {
-      opacity: 0;
-      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: opacity, transform;
-    }
-    .reveal { transform: translateY(20px); }
-    .reveal-left { transform: translateX(-16px); }
-    .reveal-right { transform: translateX(16px); }
-    .reveal.is-visible, .reveal-left.is-visible, .reveal-right.is-visible { opacity: 1; transform: translate(0, 0); }
-    .delay-100 { transition-delay: 100ms; }
-    .delay-200 { transition-delay: 200ms; }
-
-    /* Hover Lift (Desktop/Pointer Devices Only) */
-    .card-lift { transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.25s ease; }
-    @media (hover: hover) {
-      .card-lift:hover { transform: translateY(-4px); }
-    }
-
-    /* Fluid Accordions */
-    .accordion-panel {
-      display: grid;
-      grid-template-rows: 0fr;
-      opacity: 0;
-      transition: grid-template-rows 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
-    }
-    .accordion-panel.is-open { grid-template-rows: 1fr; opacity: 1; }
-    .accordion-inner { overflow: hidden; }
-
-    /* Modal Transitions */
-    .modal-backdrop { opacity: 0; pointer-events: none; transition: opacity 0.25s ease; }
-    .modal-backdrop.is-open { opacity: 1; pointer-events: auto; }
-    .modal-dialog {
-      opacity: 0;
-      transform: scale(0.96) translateY(12px);
-      transition: opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1), transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .modal-backdrop.is-open .modal-dialog { opacity: 1; transform: scale(1) translateY(0); }
-
-    /* Subtle Hero Grid */
     .hero-grid {
       background-image:
         linear-gradient(to right, rgba(0, 112, 243, 0.055) 1px, transparent 1px),
@@ -235,16 +174,28 @@
         linear-gradient(to bottom, rgba(0, 136, 255, 0.09) 1px, transparent 1px);
     }
 
-    /* Calm Mobile Scrolling */
-    @media (max-width: 639px) {
-      .animate-float { animation: none; }
+    .accordion-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
     }
+    .accordion-panel.is-open { grid-template-rows: 1fr; opacity: 1; }
+    .accordion-inner { overflow: hidden; }
+
+    .modal-backdrop { opacity: 0; pointer-events: none; transition: opacity 0.25s ease; }
+    .modal-backdrop.is-open { opacity: 1; pointer-events: auto; }
+    .modal-dialog {
+      opacity: 0;
+      transform: scale(0.96) translateY(12px);
+      transition: opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1), transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .modal-backdrop.is-open .modal-dialog { opacity: 1; transform: scale(1) translateY(0); }
+
     @media (prefers-reduced-motion: reduce) {
-      .animate-marquee, .animate-marquee-slow, .animate-float, .animate-orb, .cert-sheen::after, .text-gradient-animated { animation: none !important; }
-      .reveal, .reveal-left, .reveal-right { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .animate-marquee, .animate-orb, .text-gradient-animated { animation: none !important; }
     }
 
-    /* Custom Scrollbar */
     ::-webkit-scrollbar { width: 8px; }
     ::-webkit-scrollbar-track { background: #F4F9FF; }
     .dark ::-webkit-scrollbar-track { background: #020B24; }
@@ -266,21 +217,21 @@
       <span class="flex items-center gap-2"><span class="text-electric-bright">✦</span> New Live Online Cohort Enrolling Now</span>
       <span class="flex items-center gap-2"><span class="text-electric-bright">✦</span> Innovate with Modern Tools · Build Real Projects · Elevate Your Career</span>
       <span class="flex items-center gap-2"><span class="text-electric-bright">✦</span> 100% Virtual Mentor-Led Classes &amp; 1-on-1 Coaching</span>
-      <a href="https://www.marviontech.org/enroll" class="inline-flex items-center gap-1 font-semibold text-electric-bright hover:underline">Claim your seat →</a>
+      <span class="flex items-center gap-2 text-electric-bright font-semibold">✦ Full Payment &amp; 2-Part Installments Available</span>
       <span class="flex items-center gap-2"><span class="text-electric-bright">✦</span> New Live Online Cohort Enrolling Now</span>
       <span class="flex items-center gap-2"><span class="text-electric-bright">✦</span> Innovate with Modern Tools · Build Real Projects · Elevate Your Career</span>
       <span class="flex items-center gap-2"><span class="text-electric-bright">✦</span> 100% Virtual Mentor-Led Classes &amp; 1-on-1 Coaching</span>
-      <a href="https://www.marviontech.org/enroll" class="inline-flex items-center gap-1 font-semibold text-electric-bright hover:underline">Claim your seat →</a>
+      <span class="flex items-center gap-2 text-electric-bright font-semibold">✦ Full Payment &amp; 2-Part Installments Available</span>
     </div>
   </div>
 
   <!-- ======================================================================= -->
-  <!-- 2. STICKY NAVIGATION BAR (Mobile, Tablet & Laptop Ready)                -->
+  <!-- 2. STICKY NAVIGATION BAR (Linked to index.html + Dark Mode Toggle)      -->
   <!-- ======================================================================= -->
   <header id="site-header" class="sticky top-0 z-40 bg-white/95 dark:bg-navy-dark/95 backdrop-blur-md border-b border-slate-200/80 dark:border-white/10 transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
       <!-- Brand Identity -->
-      <a href="#home" class="flex items-center gap-2 sm:gap-2.5 group shrink-0 min-w-0">
+      <a href="index.html#home" class="flex items-center gap-2 sm:gap-2.5 group shrink-0 min-w-0">
         <img data-marvion-logo="true" alt="MarvionTech Logo" class="h-9 sm:h-11 w-auto object-contain dark:bg-white dark:rounded-lg dark:p-1 transition-transform duration-300 group-hover:scale-105" />
         <div class="leading-none">
           <div class="font-display font-extrabold text-lg sm:text-xl tracking-tight">
@@ -290,31 +241,28 @@
         </div>
       </a>
 
-      <!-- Laptop/Desktop Navigation Links (1024px+) -->
+      <!-- Laptop/Desktop Navigation Links -->
       <nav aria-label="Main Navigation" class="hidden lg:flex items-center gap-6 xl:gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#home" class="hover:text-electric dark:hover:text-electric-bright transition-colors">Home</a>
-        <a href="#courses" class="hover:text-electric dark:hover:text-electric-bright transition-colors">Courses</a>
-        <a href="#mission" class="hover:text-electric dark:hover:text-electric-bright transition-colors">Our Mission</a>
-        <a href="#certificate" class="hover:text-electric dark:hover:text-electric-bright transition-colors">Certificate</a>
-        <a href="#register" class="hover:text-electric dark:hover:text-electric-bright transition-colors">How to Register</a>
-        <a href="#faq" class="hover:text-electric dark:hover:text-electric-bright transition-colors">FAQs</a>
+        <a href="index.html#home" class="hover:text-electric dark:hover:text-electric-bright transition-colors">Home</a>
+        <a href="index.html#courses" class="hover:text-electric dark:hover:text-electric-bright transition-colors">Courses</a>
+        <a href="index.html#mission" class="hover:text-electric dark:hover:text-electric-bright transition-colors">Our Mission</a>
+        <a href="index.html#certificate" class="hover:text-electric dark:hover:text-electric-bright transition-colors">Certificate</a>
+        <a href="index.html#register" class="hover:text-electric dark:hover:text-electric-bright transition-colors">How to Register</a>
+        <a href="index.html#faq" class="hover:text-electric dark:hover:text-electric-bright transition-colors">FAQs</a>
       </nav>
 
-      <!-- Right Action Controls -->
+      <!-- Right Controls -->
       <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
-        <!-- Dark Mode Toggle Button -->
         <button onclick="toggleDarkMode()" aria-label="Toggle Dark Mode" title="Switch Light / Dark Mode" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl border border-slate-200 dark:border-white/15 bg-electric-ice/70 dark:bg-navy text-navy dark:text-electric-bright hover:border-electric flex items-center justify-center transition-all">
           <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
           <svg class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
         </button>
 
-        <!-- Tablet & Laptop Action Buttons -->
         <div class="hidden md:flex items-center gap-2.5">
           <button onclick="openGuideModal()" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 bg-electric-ice dark:bg-navy hover:bg-electric-soft dark:hover:bg-navy-light border border-electric/20 dark:border-white/15 transition-all whitespace-nowrap">Free Course Guide</button>
-          <a href="https://www.marviontech.org/enroll" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-electric hover:bg-electric-dark shadow-glow transition-all whitespace-nowrap inline-flex items-center justify-center">Enroll Now</a>
+          <a href="index.html" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-navy dark:text-white border border-slate-200 dark:border-white/15 hover:border-electric transition-all whitespace-nowrap">← Back to Home</a>
         </div>
 
-        <!-- Mobile & Tablet Drawer Toggle -->
         <button id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" class="lg:hidden w-10 h-10 sm:w-11 sm:h-11 rounded-xl border border-slate-200 dark:border-white/15 text-navy dark:text-white hover:bg-electric-ice dark:hover:bg-navy flex items-center justify-center transition-colors">
           <svg id="menu-icon-open" class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
           <svg id="menu-icon-close" class="w-5 h-5 sm:w-6 sm:h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -326,16 +274,16 @@
     <div id="mobile-menu" class="accordion-panel lg:hidden bg-white dark:bg-navy-dark border-t border-slate-100 dark:border-white/10 shadow-lg">
       <div class="accordion-inner px-4 sm:px-6 pt-3 pb-6">
         <div class="grid sm:grid-cols-2 gap-1.5">
-          <a href="#home" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">Home</a>
-          <a href="#courses" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">Courses</a>
-          <a href="#mission" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">Our Mission</a>
-          <a href="#certificate" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">Certificate</a>
-          <a href="#register" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">How to Register</a>
-          <a href="#faq" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">FAQs</a>
+          <a href="index.html#home" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">Home</a>
+          <a href="index.html#courses" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">Courses</a>
+          <a href="index.html#mission" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">Our Mission</a>
+          <a href="index.html#certificate" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">Certificate</a>
+          <a href="index.html#register" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">How to Register</a>
+          <a href="index.html#faq" onclick="closeMobileMenu()" class="flex items-center min-h-[44px] px-3 rounded-xl text-sm font-semibold text-navy dark:text-slate-100 hover:bg-electric-ice dark:hover:bg-navy hover:text-electric">FAQs</a>
         </div>
         <div class="mt-4 pt-4 grid sm:grid-cols-2 gap-2.5 border-t border-slate-100 dark:border-white/10 md:hidden">
           <button onclick="closeMobileMenu(); openGuideModal()" class="w-full min-h-[46px] rounded-xl text-sm font-semibold text-navy dark:text-white bg-electric-ice dark:bg-navy border border-electric/20 dark:border-white/15">Free Course Guide</button>
-          <a href="https://www.marviontech.org/enroll" onclick="closeMobileMenu()" class="w-full min-h-[46px] rounded-xl text-sm font-semibold text-white bg-electric shadow-glow flex items-center justify-center">Enroll Now</a>
+          <a href="index.html" class="w-full min-h-[46px] rounded-xl text-sm font-semibold text-white bg-navy dark:bg-electric flex items-center justify-center">← Back to Home</a>
         </div>
       </div>
     </div>
@@ -343,403 +291,340 @@
 
   <main>
     <!-- ===================================================================== -->
-    <!-- 3. HERO SECTION (Mobile, Tablet & Laptop Optimized)                   -->
+    <!-- 3. ENROLLMENT HERO & 4-STEP PROGRESS BAR                              -->
     <!-- ===================================================================== -->
-    <section id="home" class="relative hero-grid pt-10 pb-14 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-24 overflow-hidden">
-      <div class="pointer-events-none absolute -top-24 right-0 w-72 h-72 sm:w-[480px] sm:h-[480px] bg-electric/15 dark:bg-electric/20 rounded-full blur-3xl animate-orb"></div>
-      <div class="pointer-events-none absolute bottom-0 -left-24 w-64 h-64 sm:w-[400px] sm:h-[400px] bg-navy/10 dark:bg-electric-bright/10 rounded-full blur-3xl animate-orb" style="animation-delay: 2.5s;"></div>
-
+    <section class="relative hero-grid pt-10 pb-10 sm:pt-14 sm:pb-12 border-b border-slate-200/80 dark:border-white/10 overflow-hidden">
+      <div class="pointer-events-none absolute -top-24 right-0 w-72 h-72 sm:w-[440px] sm:h-[440px] bg-electric/15 dark:bg-electric/20 rounded-full blur-3xl animate-orb"></div>
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <!-- Hero Text Column -->
-          <div class="lg:col-span-7 min-w-0 space-y-5 sm:space-y-6 reveal">
-            <h1 class="font-display font-extrabold text-[2.15rem] sm:text-5xl lg:text-[3.35rem] xl:text-[3.55rem] leading-[1.08] tracking-tight text-navy dark:text-white">
-              Innovate Boldly.<br />
-              Build Real Skills.<br />
-              <span class="text-gradient-animated">Elevate Your Career.</span>
-            </h1>
-            <p class="text-[15px] sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-              MarvionTech is a 100% online tech and digital academy designed for thinkers, builders, and ambitious learners everywhere. Join interactive virtual cohorts across 7 career-shaping courses, turning fresh curiosity into verified digital mastery from anywhere in the world.
-            </p>
-            <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-3.5 pt-1">
-              <a href="https://www.marviontech.org/enroll" class="group w-full sm:w-auto min-h-[48px] px-7 py-3.5 rounded-xl bg-electric hover:bg-electric-dark text-white font-semibold text-sm sm:text-base shadow-glow transition-all inline-flex items-center justify-center gap-2">
-                Start Your Application
-                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
-              </a>
-              <a href="#courses" class="w-full sm:w-auto min-h-[48px] px-7 py-3.5 rounded-xl bg-white dark:bg-navy hover:bg-electric-ice dark:hover:bg-navy-light text-navy dark:text-white font-semibold text-sm sm:text-base border border-slate-200 dark:border-white/15 hover:border-electric/40 transition-all inline-flex items-center justify-center">
-                Explore 7 Courses
-              </a>
-            </div>
-            <!-- Quick Highlights -->
-            <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-5 border-t border-slate-200/80 dark:border-white/10 max-w-xl">
-              <div class="min-w-0">
-                <div class="font-display font-extrabold text-xl sm:text-2xl md:text-3xl text-navy dark:text-white">7</div>
-                <div class="text-[11px] sm:text-xs md:text-sm text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">In-Demand Courses</div>
-              </div>
-              <div class="min-w-0">
-                <div class="font-display font-extrabold text-xl sm:text-2xl md:text-3xl text-electric dark:text-electric-bright">100%</div>
-                <div class="text-[11px] sm:text-xs md:text-sm text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">Live Online Delivery</div>
-              </div>
-              <div class="min-w-0">
-                <div class="font-display font-extrabold text-xl sm:text-2xl md:text-3xl text-navy dark:text-white">Zero</div>
-                <div class="text-[11px] sm:text-xs md:text-sm text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">Prior Experience</div>
-              </div>
+        <div class="max-w-3xl space-y-4">
+          <p class="text-xs font-bold uppercase tracking-[0.22em] text-electric dark:text-electric-bright">Live Online Admissions · Innovate. Build. Elevate.</p>
+          <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-[1.08] tracking-tight text-navy dark:text-white">
+            Innovate Boldly. Build Real Skills.<br />
+            <span class="text-gradient-animated">Enroll in Your Next Course.</span>
+          </h1>
+          <p class="text-sm sm:text-base lg:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+            Complete your registration below to reserve your seat in our upcoming 100% online live cohort. No prior tech background needed—just choose your course and start building.
+          </p>
+        </div>
+
+        <!-- 4-Step Enrollment Journey Progress Bar -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-8" id="enrollment-stepper">
+          <div id="step-pill-1" class="rounded-2xl p-3.5 sm:p-4 bg-white dark:bg-navy border-2 border-electric shadow-card flex items-center gap-3 transition-all">
+            <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-electric text-white font-display font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0">01</span>
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-electric dark:text-electric-bright">Active</div>
+              <div class="font-display font-bold text-xs sm:text-sm text-navy dark:text-white leading-snug">Choose your course</div>
             </div>
           </div>
+          <div id="step-pill-2" class="rounded-2xl p-3.5 sm:p-4 bg-white/80 dark:bg-navy/70 border border-slate-200 dark:border-white/10 flex items-center gap-3 transition-all">
+            <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-slate-100 dark:bg-white/10 text-navy dark:text-white font-display font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0">02</span>
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Next</div>
+              <div class="font-display font-bold text-xs sm:text-sm text-navy dark:text-white leading-snug">Complete payment</div>
+            </div>
+          </div>
+          <div id="step-pill-3" class="rounded-2xl p-3.5 sm:p-4 bg-white/80 dark:bg-navy/70 border border-slate-200 dark:border-white/10 flex items-center gap-3 transition-all">
+            <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-slate-100 dark:bg-white/10 text-navy dark:text-white font-display font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0">03</span>
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Step 03</div>
+              <div class="font-display font-bold text-xs sm:text-sm text-navy dark:text-white leading-snug">Confirm your Cohort</div>
+            </div>
+          </div>
+          <div id="step-pill-4" class="rounded-2xl p-3.5 sm:p-4 bg-white/80 dark:bg-navy/70 border border-slate-200 dark:border-white/10 flex items-center gap-3 transition-all">
+            <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-slate-100 dark:bg-white/10 text-navy dark:text-white font-display font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0">04</span>
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Final</div>
+              <div class="font-display font-bold text-xs sm:text-sm text-navy dark:text-white leading-snug">Get onboarded</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <!-- Hero Interactive Virtual Studio Card -->
-          <div class="lg:col-span-5 min-w-0 reveal-right delay-200 max-w-2xl lg:max-w-none mx-auto w-full">
-            <div class="animate-float rounded-3xl bg-navy dark:bg-navy-surface text-white p-4 sm:p-6 shadow-2xl border border-white/15 relative overflow-hidden">
-              <div class="pointer-events-none absolute -top-16 -right-16 w-48 h-48 bg-electric/30 rounded-full blur-2xl"></div>
-              <div class="flex items-center justify-between gap-2 pb-3.5 border-b border-white/10">
-                <div class="flex items-center gap-1.5 min-w-0">
-                  <span class="w-2.5 h-2.5 rounded-full bg-rose-400 shrink-0"></span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-amber-400 shrink-0"></span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0"></span>
-                  <span class="ml-1.5 text-[11px] sm:text-xs font-mono text-slate-300 truncate">marviontech://virtual-studio</span>
+    <!-- ===================================================================== -->
+    <!-- 4. MAIN ENROLLMENT WORKSPACE (Form + Live Sticky Order Summary)       -->
+    <!-- ===================================================================== -->
+    <section class="py-12 sm:py-16 lg:py-20 bg-electric-ice/40 dark:bg-navy-dark transition-colors">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+          <!-- LEFT COLUMN: Interactive Application Form (or Step 2 Payment Confirmation) -->
+          <div class="lg:col-span-7 xl:col-span-8 min-w-0">
+
+            <!-- APPLICATION FORM CARD -->
+            <form id="full-enroll-form" onsubmit="handlePageEnrollSubmit(event)" class="space-y-6 sm:space-y-8">
+
+              <!-- Block 1: Choose Your Course (All 7 Courses) -->
+              <div class="rounded-3xl bg-white dark:bg-navy border border-slate-200/90 dark:border-white/10 p-5 sm:p-7 shadow-card">
+                <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-100 dark:border-white/10">
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-electric dark:text-electric-bright">Part 1 of 3</span>
+                    <h2 class="font-display font-extrabold text-xl sm:text-2xl text-navy dark:text-white mt-0.5">Choose Your Course</h2>
+                  </div>
+                  <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">7 Live Online Courses</span>
                 </div>
-                <span class="px-2.5 py-1 rounded-full bg-electric/20 border border-electric-bright/40 text-electric-bright text-[10px] sm:text-[11px] font-bold tracking-wide shrink-0">LIVE ONLINE</span>
+
+                <!-- Category Quick Filter -->
+                <div class="flex flex-wrap gap-2 mt-4" id="enroll-course-filters">
+                  <button type="button" data-cat="all" class="enroll-filter-btn min-h-[36px] px-3.5 py-1.5 rounded-full text-xs font-semibold bg-navy dark:bg-electric text-white transition-all">All Courses</button>
+                  <button type="button" data-cat="tech-ai" class="enroll-filter-btn min-h-[36px] px-3.5 py-1.5 rounded-full text-xs font-semibold bg-electric-ice dark:bg-navy-dark text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10 hover:border-electric transition-all">Tech &amp; AI</button>
+                  <button type="button" data-cat="business" class="enroll-filter-btn min-h-[36px] px-3.5 py-1.5 rounded-full text-xs font-semibold bg-electric-ice dark:bg-navy-dark text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10 hover:border-electric transition-all">Digital Business</button>
+                  <button type="button" data-cat="creative" class="enroll-filter-btn min-h-[36px] px-3.5 py-1.5 rounded-full text-xs font-semibold bg-electric-ice dark:bg-navy-dark text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10 hover:border-electric transition-all">Creative &amp; Media</button>
+                </div>
+
+                <!-- Dynamic Clickable Course Cards -->
+                <div id="selectable-courses-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mt-5"></div>
               </div>
-              <!-- Interactive Preview Tabs (2x2 Grid on Mobile, Flex on Tablet/Laptop) -->
-              <div class="mt-4 grid grid-cols-2 sm:flex sm:flex-wrap gap-1.5" id="hero-preview-tabs">
-                <button data-preview="ai" class="preview-tab px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold bg-electric text-white transition-all text-center">Artificial Intelligence</button>
-                <button data-preview="data" class="preview-tab px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold bg-white/10 text-slate-200 hover:bg-white/20 transition-all text-center">Data Analysis</button>
-                <button data-preview="auto" class="preview-tab px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold bg-white/10 text-slate-200 hover:bg-white/20 transition-all text-center">AI Automation</button>
-                <button data-preview="design" class="preview-tab px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold bg-white/10 text-slate-200 hover:bg-white/20 transition-all text-center">Creative Media</button>
-              </div>
-              <!-- Dynamic Studio Content -->
-              <div id="hero-preview-body" class="mt-4 sm:mt-5 space-y-4"></div>
-              <!-- Motto Bar -->
-              <div class="mt-4 sm:mt-5 pt-3.5 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs text-slate-300">
-                <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span> Mentor Feedback Active</span>
-                <span class="font-semibold tracking-wider text-electric-bright uppercase">Innovate · Build · Elevate</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- ===================================================================== -->
-    <!-- 4. SKILLS TICKER RIBBON                                               -->
-    <!-- ===================================================================== -->
-    <div class="bg-electric-ice dark:bg-navy border-y border-electric/15 dark:border-white/10 py-3 sm:py-3.5 overflow-hidden">
-      <div class="animate-marquee-slow flex items-center gap-7 sm:gap-8 whitespace-nowrap text-[11px] sm:text-xs md:text-sm font-bold tracking-wider uppercase text-navy/80 dark:text-sky-200">
-        <span>✦ Artificial Intelligence</span>
-        <span>✦ Excel, SQL &amp; Power BI</span>
-        <span>✦ No-Code AI Automation</span>
-        <span>✦ Social Media Growth Systems</span>
-        <span>✦ Executive Virtual Assistance</span>
-        <span>✦ Brand &amp; Graphics Design</span>
-        <span>✦ Commercial Video Editing</span>
-        <span>✦ Live Portfolio Critiques</span>
-        <span>✦ Artificial Intelligence</span>
-        <span>✦ Excel, SQL &amp; Power BI</span>
-        <span>✦ No-Code AI Automation</span>
-        <span>✦ Social Media Growth Systems</span>
-        <span>✦ Executive Virtual Assistance</span>
-        <span>✦ Brand &amp; Graphics Design</span>
-        <span>✦ Commercial Video Editing</span>
-        <span>✦ Live Portfolio Critiques</span>
-      </div>
-    </div>
+              <!-- Block 2: Learning Format & Payment Plan -->
+              <div class="rounded-3xl bg-white dark:bg-navy border border-slate-200/90 dark:border-white/10 p-5 sm:p-7 shadow-card space-y-6">
+                <div class="pb-4 border-b border-slate-100 dark:border-white/10">
+                  <span class="text-xs font-bold uppercase tracking-wider text-electric dark:text-electric-bright">Part 2 of 3</span>
+                  <h2 class="font-display font-extrabold text-xl sm:text-2xl text-navy dark:text-white mt-0.5">Learning Format &amp; Payment Plan</h2>
+                </div>
 
-    <!-- ===================================================================== -->
-    <!-- 5. ONLINE LEARNING MODES (1 Col Mobile · Balanced Tablet · 3 Cols LG) -->
-    <!-- ===================================================================== -->
-    <section class="py-16 sm:py-20 bg-white dark:bg-navy-dark transition-colors">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl reveal">
-          <p class="text-xs font-bold uppercase tracking-[0.2em] text-electric dark:text-electric-bright">Flexible Virtual Formats</p>
-          <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy dark:text-white mt-2">Designed to Fit Your Screen and Your Schedule.</h2>
-          <p class="text-slate-600 dark:text-slate-300 mt-3 text-sm sm:text-base">Every MarvionTech experience happens 100% online, so wherever you live, high-level mentorship and collaborative learning are always one click away.</p>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 mt-10 sm:mt-12">
-          <div class="reveal card-lift rounded-2xl p-6 sm:p-7 bg-electric-ice/70 dark:bg-navy border border-electric/15 dark:border-white/10 hover:border-electric/50 shadow-card flex flex-col justify-between">
-            <div>
-              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-electric text-white flex items-center justify-center font-display font-bold text-base sm:text-lg shadow-glow">01</div>
-              <span class="inline-block mt-4 sm:mt-5 text-[11px] font-bold uppercase tracking-wider text-electric-dark dark:text-electric-bright bg-electric-soft dark:bg-electric/20 px-2.5 py-1 rounded-md">Live Group Sessions</span>
-              <h3 class="font-display font-bold text-lg sm:text-xl text-navy dark:text-white mt-3">Live Online Cohorts</h3>
-              <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Learn in real time alongside driven classmates, ask questions on the spot, and build weekly deliverables guided by working industry mentors.</p>
-            </div>
-            <a href="#courses" class="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-electric dark:text-electric-bright hover:underline">Browse cohort courses →</a>
-          </div>
-
-          <div class="reveal delay-100 card-lift rounded-2xl p-6 sm:p-7 bg-white dark:bg-navy border border-slate-200 dark:border-white/10 hover:border-electric/50 shadow-card flex flex-col justify-between">
-            <div>
-              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-navy dark:bg-navy-light text-white flex items-center justify-center font-display font-bold text-base sm:text-lg">02</div>
-              <span class="inline-block mt-4 sm:mt-5 text-[11px] font-bold uppercase tracking-wider text-navy dark:text-slate-200 bg-slate-100 dark:bg-white/10 px-2.5 py-1 rounded-md">Personal Pace</span>
-              <h3 class="font-display font-bold text-lg sm:text-xl text-navy dark:text-white mt-3">1-on-1 Virtual Mentorship</h3>
-              <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Prefer dedicated attention? Get a private online tutor, customized project milestones, and flexible session times built around your calendar.</p>
-            </div>
-            <a href="https://www.marviontech.org/enroll?format=private" class="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-electric dark:text-electric-bright hover:underline">Request private coaching →</a>
-          </div>
-
-          <!-- Spans cleanly across 2 columns on Tablets (md) to avoid orphan spacing -->
-          <div class="reveal delay-200 card-lift rounded-2xl p-6 sm:p-7 bg-white dark:bg-navy border border-slate-200 dark:border-white/10 hover:border-electric/50 shadow-card flex flex-col justify-between md:col-span-2 lg:col-span-1">
-            <div>
-              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-electric-dark text-white flex items-center justify-center font-display font-bold text-base sm:text-lg">03</div>
-              <span class="inline-block mt-4 sm:mt-5 text-[11px] font-bold uppercase tracking-wider text-electric-dark dark:text-electric-bright bg-electric-soft dark:bg-electric/20 px-2.5 py-1 rounded-md">Remote Organizations</span>
-              <h3 class="font-display font-bold text-lg sm:text-xl text-navy dark:text-white mt-3">Online Team Upskilling</h3>
-              <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Equip your remote workforce with AI automation, data reporting, and modern digital workflows through tailored virtual workshops.</p>
-            </div>
-            <button onclick="openGuideModal()" class="inline-flex items-center gap-1.5 mt-5 text-sm font-semibold text-electric dark:text-electric-bright hover:underline text-left">Train your remote team →</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================== -->
-    <!-- 6. OUR MISSION & PHILOSOPHY (Innovate. Build. Elevate.)               -->
-    <!-- ===================================================================== -->
-    <section id="mission" class="py-16 sm:py-20 bg-navy dark:bg-navy-surface text-white relative overflow-hidden dark:border-y dark:border-white/10">
-      <div class="pointer-events-none absolute top-0 right-0 w-72 h-72 sm:w-96 sm:h-96 bg-electric/20 rounded-full blur-3xl animate-orb"></div>
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          <div class="lg:col-span-5 reveal-left space-y-4 sm:space-y-5">
-            <p class="text-xs font-bold uppercase tracking-[0.22em] text-electric-bright">Our Mission</p>
-            <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl leading-tight">
-              Turning Ambition into Global Digital Capability.
-            </h2>
-            <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
-              We founded MarvionTech to remove geography, jargon, and outdated lectures from tech education. Our mission is to give every willing learner direct online access to clear mentorship, practical modern tools, and a supportive community that fuels lasting career growth.
-            </p>
-            <div class="pt-1">
-              <a href="https://www.marviontech.org/enroll" class="w-full sm:w-auto min-h-[46px] px-6 py-3 rounded-xl bg-electric hover:bg-electric-bright text-white font-semibold text-sm shadow-glow transition-all inline-flex items-center justify-center">
-                Join the Next Cohort
-              </a>
-            </div>
-          </div>
-          <!-- Three Motto Pillars -->
-          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5 reveal-right">
-            <div class="card-lift rounded-2xl p-5 sm:p-6 bg-white/5 border border-white/10 hover:border-electric-bright/60 backdrop-blur-sm">
-              <div class="w-10 h-10 rounded-xl bg-electric/20 text-electric-bright flex items-center justify-center font-display font-extrabold">01</div>
-              <h3 class="font-display font-bold text-lg sm:text-xl mt-4 text-white">Innovate</h3>
-              <p class="text-sm text-slate-300 mt-2 leading-relaxed">Think beyond routine checklists. Learn how to pair human creativity with AI and modern software to solve problems faster.</p>
-            </div>
-            <div class="card-lift rounded-2xl p-5 sm:p-6 bg-white/5 border border-white/10 hover:border-electric-bright/60 backdrop-blur-sm">
-              <div class="w-10 h-10 rounded-xl bg-electric/20 text-electric-bright flex items-center justify-center font-display font-extrabold">02</div>
-              <h3 class="font-display font-bold text-lg sm:text-xl mt-4 text-white">Build</h3>
-              <p class="text-sm text-slate-300 mt-2 leading-relaxed">Move straight from lesson to execution. Ship dashboards, automations, campaigns, designs, and edits that prove your ability.</p>
-            </div>
-            <div class="card-lift rounded-2xl p-5 sm:p-6 bg-white/5 border border-white/10 hover:border-electric-bright/60 backdrop-blur-sm">
-              <div class="w-10 h-10 rounded-xl bg-electric/20 text-electric-bright flex items-center justify-center font-display font-extrabold">03</div>
-              <h3 class="font-display font-bold text-lg sm:text-xl mt-4 text-white">Elevate</h3>
-              <p class="text-sm text-slate-300 mt-2 leading-relaxed">Step into remote roles, freelance contracts, or new promotions with a polished portfolio, verified credential, and unstoppable confidence.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================== -->
-    <!-- 7. COURSES SECTION (All 7 Courses · 1-Col Mobile / 2-Col Tablet & LG) -->
-    <!-- ===================================================================== -->
-    <section id="courses" class="py-16 sm:py-24 bg-electric-ice/50 dark:bg-navy-dark transition-colors">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 reveal">
-          <div class="max-w-2xl">
-            <p class="text-xs font-bold uppercase tracking-[0.2em] text-electric dark:text-electric-bright">Our Curriculum</p>
-            <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy dark:text-white mt-2">Choose the Course That Elevates You Next.</h2>
-            <p class="text-slate-600 dark:text-slate-300 mt-3 text-sm sm:text-base">Every course runs live online with practical weekly tasks, mentor feedback, and a final showcase project. Expand any course to inspect its full syllabus.</p>
-          </div>
-          <button id="toggle-all-btn" onclick="toggleAllCourses()" class="self-start lg:self-auto min-h-[42px] px-4 py-2 rounded-xl bg-white dark:bg-navy border border-slate-200 dark:border-white/15 hover:border-electric text-sm font-semibold text-navy dark:text-white transition-colors">
-            Expand all syllabi
-          </button>
-        </div>
-
-        <!-- Category Filter Tabs -->
-        <div class="flex flex-wrap items-center gap-2 sm:gap-2.5 mt-7 sm:mt-8 reveal" id="course-filters">
-          <button data-cat="all" class="filter-btn min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-navy dark:bg-electric text-white transition-all">All 7 Courses</button>
-          <button data-cat="tech-ai" class="filter-btn min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-navy text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/15 hover:border-electric transition-all">Tech &amp; AI</button>
-          <button data-cat="business" class="filter-btn min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-navy text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/15 hover:border-electric transition-all">Digital Business</button>
-          <button data-cat="creative" class="filter-btn min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-navy text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/15 hover:border-electric transition-all">Creative &amp; Media</button>
-        </div>
-
-        <!-- Dynamic 7-Course Grid -->
-        <div id="courses-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 mt-7 sm:mt-8"></div>
-      </div>
-    </section>
-
-    <!-- ===================================================================== -->
-    <!-- 8. WHY CHOOSE MARVIONTECH (1 Col Mobile · 2 Cols Tablet · 3 Cols LG)  -->
-    <!-- ===================================================================== -->
-    <section class="py-16 sm:py-24 bg-white dark:bg-navy-surface/60 border-t border-transparent dark:border-white/10 transition-colors">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <p class="text-xs font-bold uppercase tracking-[0.2em] text-electric dark:text-electric-bright">The MarvionTech Advantage</p>
-          <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy dark:text-white mt-2">Built for Builders, Not Passive Watchers.</h2>
-          <p class="text-slate-600 dark:text-slate-300 mt-3 text-sm sm:text-base">Anyone can watch endless tutorials alone. We give you structure, live mentorship, and accountability so you actually finish what you start.</p>
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 mt-10 sm:mt-14">
-          <div class="reveal card-lift p-6 rounded-2xl border border-slate-200/90 dark:border-white/10 hover:border-electric/50 bg-white dark:bg-navy shadow-card">
-            <div class="w-11 h-11 rounded-xl bg-electric-soft dark:bg-electric/20 text-electric dark:text-electric-bright flex items-center justify-center font-bold text-lg">✦</div>
-            <h3 class="font-display font-bold text-lg text-navy dark:text-white mt-4">Live, Interactive Mentorship</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Attend real-time online sessions where practitioners explain the "why," review your screen, and clear blockers immediately.</p>
-          </div>
-          <div class="reveal delay-100 card-lift p-6 rounded-2xl border border-slate-200/90 dark:border-white/10 hover:border-electric/50 bg-white dark:bg-navy shadow-card">
-            <div class="w-11 h-11 rounded-xl bg-electric-soft dark:bg-electric/20 text-electric dark:text-electric-bright flex items-center justify-center font-bold text-lg">◆</div>
-            <h3 class="font-display font-bold text-lg text-navy dark:text-white mt-4">Portfolio-First Learning</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Graduate with finished, shareable projects—dashboards, AI workflows, brand kits, or reels ready to impress recruiters and clients.</p>
-          </div>
-          <div class="reveal delay-200 card-lift p-6 rounded-2xl border border-slate-200/90 dark:border-white/10 hover:border-electric/50 bg-white dark:bg-navy shadow-card">
-            <div class="w-11 h-11 rounded-xl bg-electric-soft dark:bg-electric/20 text-electric dark:text-electric-bright flex items-center justify-center font-bold text-lg">▲</div>
-            <h3 class="font-display font-bold text-lg text-navy dark:text-white mt-4">Beginner-Friendly Structure</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Every syllabus starts cleanly from core foundations and scales smoothly into modern workflows—no prior tech degree required.</p>
-          </div>
-          <div class="reveal card-lift p-6 rounded-2xl border border-slate-200/90 dark:border-white/10 hover:border-electric/50 bg-white dark:bg-navy shadow-card">
-            <div class="w-11 h-11 rounded-xl bg-electric-soft dark:bg-electric/20 text-electric dark:text-electric-bright flex items-center justify-center font-bold text-lg">●</div>
-            <h3 class="font-display font-bold text-lg text-navy dark:text-white mt-4">Flexible Payment Plans</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Invest in your growth comfortably with transparent tuition and straightforward full or split installment options.</p>
-          </div>
-          <div class="reveal delay-100 card-lift p-6 rounded-2xl border border-slate-200/90 dark:border-white/10 hover:border-electric/50 bg-white dark:bg-navy shadow-card">
-            <div class="w-11 h-11 rounded-xl bg-electric-soft dark:bg-electric/20 text-electric dark:text-electric-bright flex items-center justify-center font-bold text-lg">★</div>
-            <h3 class="font-display font-bold text-lg text-navy dark:text-white mt-4">Verified Completion Credential</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Receive a digital MarvionTech Certificate of Completion you can display on LinkedIn, CVs, and freelance profiles.</p>
-          </div>
-          <div class="reveal delay-200 card-lift p-6 rounded-2xl border border-slate-200/90 dark:border-white/10 hover:border-electric/50 bg-white dark:bg-navy shadow-card">
-            <div class="w-11 h-11 rounded-xl bg-electric-soft dark:bg-electric/20 text-electric dark:text-electric-bright flex items-center justify-center font-bold text-lg">↗</div>
-            <h3 class="font-display font-bold text-lg text-navy dark:text-white mt-4">Peer Network &amp; Career Prep</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Stay connected in our active alumni community for collaboration, portfolio reviews, and remote opportunity leads.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================== -->
-    <!-- 9. INTERACTIVE VERIFIED CERTIFICATE SHOWCASE                          -->
-    <!-- ===================================================================== -->
-    <section id="certificate" class="py-16 sm:py-24 bg-electric-ice/60 dark:bg-navy-dark border-y border-electric/10 dark:border-white/10 transition-colors">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <div class="lg:col-span-5 min-w-0 reveal-left space-y-5">
-            <p class="text-xs font-bold uppercase tracking-[0.2em] text-electric dark:text-electric-bright">Verified Recognition</p>
-            <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy dark:text-white">Proof of Skill You Can Share Anywhere.</h2>
-            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-              Upon completing your coursework and final project, MarvionTech awards a uniquely numbered digital Certificate of Completion, backing your portfolio with clear, credible proof.
-            </p>
-            <!-- Live Certificate Customizer -->
-            <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-navy border border-slate-200 dark:border-white/10 shadow-card space-y-3">
-              <p class="text-xs font-bold uppercase tracking-wider text-navy dark:text-slate-200">Preview Your Certificate Live</p>
-              <input id="cert-name-input" type="text" placeholder="Type your full name..." value="David Johnson" oninput="updateCertPreview()" class="w-full min-h-[44px] px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark text-navy dark:text-white text-base sm:text-sm focus:outline-none focus:border-electric" />
-              <select id="cert-course-input" onchange="updateCertPreview()" class="w-full min-h-[44px] px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark text-navy dark:text-white text-base sm:text-sm focus:outline-none focus:border-electric">
-                <option>Artificial Intelligence</option>
-                <option>Data Analysis</option>
-                <option>AI Automation</option>
-                <option>Social Media Management</option>
-                <option>Virtual Assistance</option>
-                <option>Graphics Design</option>
-                <option>Video Editing</option>
-              </select>
-            </div>
-          </div>
-
-          <!-- Certificate Card -->
-          <div class="lg:col-span-7 min-w-0 reveal-right">
-            <div class="cert-sheen rounded-3xl bg-white p-5 sm:p-8 lg:p-10 border-2 border-navy/15 dark:border-electric/40 shadow-soft dark:shadow-glow relative">
-              <div class="absolute top-0 inset-x-0 h-2 bg-gradient-to-r from-navy via-electric to-electric-bright"></div>
-              <div class="flex flex-wrap items-center justify-between gap-3">
-                <div class="flex items-center gap-2 sm:gap-2.5">
-                  <img data-marvion-logo="true" alt="MarvionTech Seal" class="h-8 sm:h-10 w-auto" />
-                  <div class="leading-none">
-                    <div class="font-display font-extrabold text-sm sm:text-base"><span class="text-navy">MARVION</span><span class="text-electric">TECH</span></div>
-                    <div class="text-[8px] sm:text-[8.5px] font-bold tracking-[0.18em] text-slate-400 uppercase mt-0.5">Innovate. Build. Elevate.</div>
+                <!-- Format Selection (100% Online Only) -->
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-navy dark:text-slate-200 mb-3">Select Virtual Learning Format</label>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <button type="button" id="format-cohort" onclick="selectFormat('cohort')" class="text-left p-4 rounded-2xl border-2 border-electric bg-electric-ice/70 dark:bg-electric/15 transition-all">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-display font-bold text-sm sm:text-base text-navy dark:text-white">Live Online Cohort</span>
+                        <span class="px-2 py-0.5 rounded-md bg-electric text-white text-[10px] font-bold uppercase">Popular</span>
+                      </div>
+                      <p class="text-xs text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">Interactive group sessions with live mentors, peer projects, and cohort recordings.</p>
+                    </button>
+                    <button type="button" id="format-private" onclick="selectFormat('private')" class="text-left p-4 rounded-2xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark/70 hover:border-electric/60 transition-all">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-display font-bold text-sm sm:text-base text-navy dark:text-white">1-on-1 Virtual Mentorship</span>
+                        <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-white/10 text-navy dark:text-slate-200 text-[10px] font-bold uppercase">Private</span>
+                      </div>
+                      <p class="text-xs text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">Dedicated personal mentor, custom pace, and flexible online class schedule.</p>
+                    </button>
                   </div>
                 </div>
-                <span class="px-2.5 sm:px-3 py-1 rounded-full bg-electric-soft text-electric-dark text-[10px] sm:text-xs font-bold tracking-wide">VERIFIED CREDENTIAL</span>
-              </div>
-              <div class="text-center my-6 sm:my-8 space-y-2 sm:space-y-2.5">
-                <p class="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] sm:tracking-[0.26em] text-electric">Certificate of Completion</p>
-                <p class="text-[11px] sm:text-xs uppercase tracking-widest text-slate-400">Awarded with distinction to</p>
-                <h3 id="cert-preview-name" class="font-display font-extrabold text-xl sm:text-3xl text-navy break-words transition-all">David Johnson</h3>
-                <p class="text-xs sm:text-sm text-slate-600 max-w-lg mx-auto leading-relaxed pt-1">
-                  for successfully completing the live online practical course in
-                  <span id="cert-preview-course" class="font-bold text-electric-dark">Artificial Intelligence</span>
-                  and delivering a mentor-approved capstone project.
-                </p>
-              </div>
-              <div class="pt-4 sm:pt-5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-[11px] sm:text-xs text-slate-500">
+
+                <!-- Payment Plan Selection -->
                 <div>
-                  <div class="font-display font-bold text-navy">MarvionTech Academic Board</div>
-                  <div>Innovate. Build. Elevate.</div>
-                </div>
-                <div class="sm:text-right font-mono">
-                  <div class="text-navy font-semibold">ID: MVT-2027-4920</div>
-                  <div>Digital Credential</div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-navy dark:text-slate-200 mb-3">Choose Payment Option</label>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <button type="button" id="plan-full" onclick="selectPlan('full')" class="text-left p-4 rounded-2xl border-2 border-electric bg-electric-ice/70 dark:bg-electric/15 transition-all">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-display font-bold text-sm sm:text-base text-navy dark:text-white">Full Payment</span>
+                        <span class="text-xs font-bold text-electric dark:text-electric-bright">100% Once</span>
+                      </div>
+                      <p class="text-xs text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">Pay once for complete uninterrupted access through graduation and certification.</p>
+                    </button>
+                    <button type="button" id="plan-installment" onclick="selectPlan('installment')" class="text-left p-4 rounded-2xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark/70 hover:border-electric/60 transition-all">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-display font-bold text-sm sm:text-base text-navy dark:text-white">2-Part Installment</span>
+                        <span class="text-xs font-bold text-slate-500 dark:text-slate-300">50% Now</span>
+                      </div>
+                      <p class="text-xs text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">Reserve your seat with 50% today and pay the remaining 50% mid-cohort.</p>
+                    </button>
+                  </div>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- ===================================================================== -->
-    <!-- 10. HOW TO REGISTER — INTERACTIVE 4-STEP FLOW                         -->
-    <!-- ===================================================================== -->
-    <section id="register" class="py-16 sm:py-24 bg-white dark:bg-navy-surface/60 transition-colors">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl reveal">
-          <p class="text-xs font-bold uppercase tracking-[0.2em] text-electric dark:text-electric-bright">Simple Admissions</p>
-          <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy dark:text-white mt-2">From First Click to First Live Class in 4 Steps.</h2>
-          <p class="text-slate-600 dark:text-slate-300 mt-3 text-sm sm:text-base">Zero complicated entry exams. Follow four quick steps to secure your online seat and start building.</p>
-        </div>
-        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 mt-10 sm:mt-12 items-start">
-          <!-- Clickable 4 Steps List -->
-          <div class="lg:col-span-6 min-w-0 space-y-3 sm:space-y-3.5 reveal-left" id="register-steps-list"></div>
-          <!-- Sticky Interactive Step Preview Window -->
-          <div class="lg:col-span-6 min-w-0 lg:sticky lg:top-28 reveal-right">
-            <div class="rounded-3xl bg-navy dark:bg-navy-dark text-white p-5 sm:p-7 shadow-2xl border border-white/15">
-              <div class="flex items-center justify-between gap-2 pb-4 border-b border-white/10">
-                <span class="text-[11px] sm:text-xs font-mono text-slate-300 truncate">marviontech://onboarding-flow</span>
-                <span id="step-badge" class="px-2.5 py-1 rounded-full bg-electric/25 text-electric-bright text-[11px] sm:text-xs font-bold shrink-0">STEP 01 / 04</span>
+              <!-- Block 3: Learner Details -->
+              <div class="rounded-3xl bg-white dark:bg-navy border border-slate-200/90 dark:border-white/10 p-5 sm:p-7 shadow-card space-y-5">
+                <div class="pb-4 border-b border-slate-100 dark:border-white/10">
+                  <span class="text-xs font-bold uppercase tracking-wider text-electric dark:text-electric-bright">Part 3 of 3</span>
+                  <h2 class="font-display font-extrabold text-xl sm:text-2xl text-navy dark:text-white mt-0.5">Your Learner Details</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="learner-first" class="block text-xs font-semibold text-navy dark:text-slate-200 mb-1.5">First Name *</label>
+                    <input required type="text" id="learner-first" placeholder="e.g. Amina" class="w-full min-h-[46px] px-4 py-2.5 rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark text-navy dark:text-white text-base sm:text-sm focus:outline-none focus:border-electric" />
+                  </div>
+                  <div>
+                    <label for="learner-last" class="block text-xs font-semibold text-navy dark:text-slate-200 mb-1.5">Last Name *</label>
+                    <input required type="text" id="learner-last" placeholder="e.g. Okafor" class="w-full min-h-[46px] px-4 py-2.5 rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark text-navy dark:text-white text-base sm:text-sm focus:outline-none focus:border-electric" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="learner-email" class="block text-xs font-semibold text-navy dark:text-slate-200 mb-1.5">Email Address *</label>
+                    <input required type="email" id="learner-email" placeholder="you@example.com" class="w-full min-h-[46px] px-4 py-2.5 rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark text-navy dark:text-white text-base sm:text-sm focus:outline-none focus:border-electric" />
+                  </div>
+                  <div>
+                    <label for="learner-phone" class="block text-xs font-semibold text-navy dark:text-slate-200 mb-1.5">WhatsApp Number *</label>
+                    <input required type="tel" id="learner-phone" placeholder="+234 800 000 0000" class="w-full min-h-[46px] px-4 py-2.5 rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark text-navy dark:text-white text-base sm:text-sm focus:outline-none focus:border-electric" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="learner-goal" class="block text-xs font-semibold text-navy dark:text-slate-200 mb-1.5">What do you hope to achieve after this course? <span class="text-slate-400 font-normal">(Optional)</span></label>
+                  <textarea id="learner-goal" rows="3" placeholder="e.g. Transition into a remote job, launch freelance services, or automate my business workflow..." class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark text-navy dark:text-white text-base sm:text-sm focus:outline-none focus:border-electric"></textarea>
+                </div>
+
+                <!-- Policy Agreement -->
+                <label class="flex items-start gap-3 cursor-pointer select-none pt-1">
+                  <input required type="checkbox" id="learner-agree" class="mt-1 w-4 h-4 rounded border-slate-300 text-electric focus:ring-electric shrink-0" />
+                  <span class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    I agree to MarvionTech’s
+                    <button type="button" onclick="openHelpModal('terms')" class="font-semibold text-electric dark:text-electric-bright hover:underline">Terms of Service</button>,
+                    <button type="button" onclick="openHelpModal('privacy')" class="font-semibold text-electric dark:text-electric-bright hover:underline">Privacy Policy</button>, and
+                    <button type="button" onclick="openHelpModal('refund')" class="font-semibold text-electric dark:text-electric-bright hover:underline">Refund Policy</button>.
+                  </span>
+                </label>
+
+                <button type="submit" id="submit-enroll-btn" class="w-full min-h-[52px] px-6 py-4 rounded-xl bg-electric hover:bg-electric-dark text-white font-display font-bold text-sm sm:text-base shadow-glow transition-all">
+                  Continue to Complete Payment — ₦75,000 →
+                </button>
               </div>
-              <div id="step-preview-panel" class="mt-5 sm:mt-6 min-h-[200px] sm:min-h-[225px]"></div>
-              <div class="mt-6 pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <span class="text-xs text-slate-400">Tap any step to inspect details</span>
-                <a href="https://www.marviontech.org/enroll" class="w-full sm:w-auto min-h-[44px] px-5 py-2.5 rounded-xl bg-electric hover:bg-electric-bright text-white text-sm font-semibold shadow-glow transition-all inline-flex items-center justify-center">
-                  Begin Step 1 Now →
+            </form>
+
+            <!-- STEP 2: COMPLETE PAYMENT & COHORT CONFIRMATION VIEW (Shown After Submitting) -->
+            <div id="payment-confirmation-card" class="hidden rounded-3xl bg-white dark:bg-navy border border-slate-200/90 dark:border-white/10 p-6 sm:p-8 lg:p-10 shadow-soft space-y-6 panel-animate">
+              <div class="flex flex-wrap items-start justify-between gap-4 pb-5 border-b border-slate-100 dark:border-white/10">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-2xl bg-emerald-100 dark:bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-2xl font-bold shrink-0">✓</div>
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-electric dark:text-electric-bright">Step 02 · Complete Payment</span>
+                    <h2 class="font-display font-extrabold text-xl sm:text-2xl text-navy dark:text-white mt-0.5">Seat Reserved — Finish Payment</h2>
+                  </div>
+                </div>
+                <span id="confirm-ref-badge" class="px-3 py-1.5 rounded-xl bg-electric-ice dark:bg-navy-dark border border-electric/20 font-mono text-xs font-bold text-navy dark:text-electric-bright">REF: MVT-2027-0000</span>
+              </div>
+
+              <p id="confirm-greeting" class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+
+              <!-- Summary Box -->
+              <div class="rounded-2xl bg-electric-ice/70 dark:bg-navy-dark border border-electric/20 dark:border-white/10 p-5 space-y-3 text-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-slate-500 dark:text-slate-400">Selected Course</span>
+                  <span id="confirm-course" class="font-display font-bold text-navy dark:text-white text-right"></span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-slate-500 dark:text-slate-400">Learning Format</span>
+                  <span id="confirm-format" class="font-semibold text-navy dark:text-white text-right"></span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-slate-500 dark:text-slate-400">Payment Plan</span>
+                  <span id="confirm-plan" class="font-semibold text-navy dark:text-white text-right"></span>
+                </div>
+                <div class="pt-3 border-t border-electric/15 dark:border-white/10 flex items-center justify-between gap-2">
+                  <span class="font-bold text-navy dark:text-white">Amount Due Now</span>
+                  <span id="confirm-amount" class="font-display font-extrabold text-xl text-electric dark:text-electric-bright"></span>
+                </div>
+              </div>
+
+              <!-- Next Step Payment Instructions -->
+              <div class="rounded-2xl bg-navy dark:bg-navy-deeper text-white p-5 sm:p-6 space-y-3">
+                <p class="text-xs font-bold uppercase tracking-wider text-electric-bright">How to Complete Payment &amp; Confirm Your Cohort</p>
+                <ol class="space-y-2 text-xs sm:text-sm text-slate-200 list-decimal list-inside leading-relaxed">
+                  <li>Send your enrollment confirmation directly to our admissions desk on WhatsApp or email <strong class="text-white">support@marviontech.org</strong> to receive your official payment link / account details.</li>
+                  <li>Once payment is verified, we immediately <strong class="text-white">Confirm your Cohort</strong> via email with your exact start date and live class links.</li>
+                  <li>Join your private cohort community to <strong class="text-white">Get onboarded</strong> and access your starter toolkit.</li>
+                </ol>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                <a id="confirm-whatsapp-btn" href="#" target="_blank" rel="noopener" class="flex-1 min-h-[48px] px-6 py-3.5 rounded-xl bg-electric hover:bg-electric-dark text-white font-semibold text-sm text-center shadow-glow transition-all inline-flex items-center justify-center gap-2">
+                  Confirm Payment on WhatsApp →
                 </a>
+                <button type="button" onclick="resetEnrollmentForm()" class="min-h-[48px] px-6 py-3.5 rounded-xl bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/20 text-navy dark:text-white font-semibold text-sm transition-colors">
+                  Edit Application
+                </button>
               </div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- ===================================================================== -->
-    <!-- 11. FREQUENTLY ASKED QUESTIONS                                        -->
-    <!-- ===================================================================== -->
-    <section id="faq" class="py-16 sm:py-24 bg-electric-ice/50 dark:bg-navy-dark border-t border-electric/10 dark:border-white/10 transition-colors">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-          <div class="lg:col-span-4 lg:sticky lg:top-28 reveal-left space-y-4">
-            <p class="text-xs font-bold uppercase tracking-[0.2em] text-electric dark:text-electric-bright">Got Questions?</p>
-            <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy dark:text-white">Everything You Need to Know.</h2>
-            <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">Unsure which course matches your goals or want to ask about installment plans? Chat directly with our admissions team.</p>
-            <div class="flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3 pt-2">
-              <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="min-h-[44px] px-5 py-2.5 rounded-xl bg-electric hover:bg-electric-dark text-white text-sm font-semibold shadow-glow transition-all inline-flex items-center justify-center">Chat on WhatsApp</a>
-              <a href="mailto:support@marviontech.org" class="min-h-[44px] px-5 py-2.5 rounded-xl bg-white dark:bg-navy hover:bg-electric-soft dark:hover:bg-navy-light text-navy dark:text-white text-sm font-semibold border border-electric/20 dark:border-white/15 transition-all inline-flex items-center justify-center">Email Admissions</a>
+          <!-- RIGHT COLUMN: Sticky Live Course & Tuition Summary Card -->
+          <aside class="lg:col-span-5 xl:col-span-4 min-w-0 lg:sticky lg:top-24 space-y-5">
+            <div class="rounded-3xl bg-navy dark:bg-navy-surface text-white p-6 sm:p-7 shadow-2xl border border-white/15 relative overflow-hidden">
+              <div class="pointer-events-none absolute -top-16 -right-16 w-44 h-44 bg-electric/30 rounded-full blur-2xl"></div>
+              <div class="relative space-y-5">
+                <div class="flex items-center justify-between gap-2 pb-4 border-b border-white/10">
+                  <span class="text-xs font-bold uppercase tracking-widest text-electric-bright">Enrollment Summary</span>
+                  <span id="summary-cat-badge" class="px-2.5 py-1 rounded-full bg-white/10 text-[11px] font-semibold text-sky-100">Tech &amp; AI</span>
+                </div>
+
+                <div>
+                  <p id="summary-meta" class="text-xs text-slate-300">Course 01 · 10 Weeks · 100% Live Online</p>
+                  <h3 id="summary-course-name" class="font-display font-extrabold text-2xl text-white mt-1">Artificial Intelligence</h3>
+                  <p id="summary-course-desc" class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed"></p>
+                </div>
+
+                <!-- Included Modules Preview -->
+                <div class="rounded-2xl bg-white/5 border border-white/10 p-4 space-y-2.5">
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-electric-bright">Key Highlights Included</p>
+                  <ul id="summary-highlights" class="space-y-1.5 text-xs text-slate-200"></ul>
+                </div>
+
+                <!-- Tuition Calculation Breakdown -->
+                <div class="space-y-2.5 pt-1 text-sm">
+                  <div class="flex items-center justify-between text-slate-300">
+                    <span>Selected Format</span>
+                    <span id="summary-format-label" class="font-semibold text-white">Live Online Cohort</span>
+                  </div>
+                  <div class="flex items-center justify-between text-slate-300">
+                    <span>Course Tuition</span>
+                    <span id="summary-total-fee" class="font-semibold text-white">₦75,000</span>
+                  </div>
+                  <div class="flex items-center justify-between text-slate-300">
+                    <span>Payment Plan</span>
+                    <span id="summary-plan-label" class="font-semibold text-white">Full Payment</span>
+                  </div>
+                  <div id="summary-balance-row" class="hidden flex items-center justify-between text-slate-300">
+                    <span>2nd Installment (Mid-Cohort)</span>
+                    <span id="summary-balance-fee" class="font-semibold text-sky-200">₦37,500</span>
+                  </div>
+                  <div class="pt-3.5 mt-2 border-t border-white/15 flex items-baseline justify-between">
+                    <span class="font-bold text-white">Due Today</span>
+                    <span id="summary-due-today" class="font-display font-extrabold text-2xl sm:text-3xl text-electric-bright">₦75,000</span>
+                  </div>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="pt-4 border-t border-white/10 grid grid-cols-2 gap-2.5 text-[11px] text-slate-300">
+                  <div class="flex items-center gap-1.5"><span class="text-emerald-400">✓</span> Live Mentor Access</div>
+                  <div class="flex items-center gap-1.5"><span class="text-emerald-400">✓</span> Session Replays</div>
+                  <div class="flex items-center gap-1.5"><span class="text-emerald-400">✓</span> Capstone Portfolio</div>
+                  <div class="flex items-center gap-1.5"><span class="text-emerald-400">✓</span> Verified Certificate</div>
+                </div>
+              </div>
             </div>
-          </div>
-          <div class="lg:col-span-8 min-w-0 space-y-3 reveal-right" id="faq-list"></div>
+
+            <!-- Need Help Card -->
+            <div class="rounded-3xl bg-white dark:bg-navy border border-slate-200/90 dark:border-white/10 p-5 sm:p-6 shadow-card space-y-3">
+              <h4 class="font-display font-bold text-base text-navy dark:text-white">Need help choosing a course?</h4>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Reach our admissions desk directly for quick guidance on syllabi, schedules, or installment plans.</p>
+              <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 pt-1">
+                <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="min-h-[42px] px-4 py-2.5 rounded-xl bg-electric-ice dark:bg-electric/15 hover:bg-electric-soft text-electric-dark dark:text-electric-bright text-xs sm:text-sm font-semibold text-center border border-electric/20 transition-colors">Chat on WhatsApp</a>
+                <a href="mailto:support@marviontech.org" class="min-h-[42px] px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/20 text-navy dark:text-white text-xs sm:text-sm font-semibold text-center transition-colors">support@marviontech.org</a>
+              </div>
+            </div>
+          </aside>
+
         </div>
       </div>
     </section>
 
     <!-- ===================================================================== -->
-    <!-- 12. FINAL CALL-TO-ACTION BANNER                                       -->
+    <!-- 5. ENROLLMENT REASSURANCE / QUICK FAQS                                -->
     <!-- ===================================================================== -->
-    <section class="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white dark:bg-navy-dark transition-colors">
-      <div class="max-w-7xl mx-auto rounded-[1.75rem] sm:rounded-[2rem] bg-gradient-to-br from-navy via-navy-light to-electric-dark text-white p-7 sm:p-12 lg:p-16 relative overflow-hidden shadow-2xl border border-white/10 reveal">
-        <div class="pointer-events-none absolute -top-20 -right-20 w-72 h-72 sm:w-80 sm:h-80 bg-electric-bright/25 rounded-full blur-3xl animate-orb"></div>
-        <div class="max-w-2xl relative space-y-4 sm:space-y-5">
-          <span class="inline-block px-3.5 py-1 rounded-full bg-white/10 border border-white/15 text-electric-bright text-[11px] sm:text-xs font-bold tracking-widest uppercase">Innovate · Build · Elevate</span>
-          <h2 class="font-display font-extrabold text-2xl sm:text-4xl lg:text-5xl leading-tight">Your Next Chapter Begins Online.</h2>
-          <p class="text-slate-200 text-sm sm:text-base lg:text-lg leading-relaxed">You do not need prior tech experience, only the decision to start. Join a live MarvionTech cohort and build skills that keep paying off.</p>
-          <div class="flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-3.5 pt-2">
-            <a href="https://www.marviontech.org/enroll" class="w-full sm:w-auto min-h-[48px] px-7 py-3.5 rounded-xl bg-white text-navy hover:bg-electric-ice font-bold text-sm sm:text-base transition-all shadow-lg inline-flex items-center justify-center">Enroll in a Course</a>
-            <button onclick="openGuideModal()" class="w-full sm:w-auto min-h-[48px] px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold text-sm sm:text-base transition-all">Get Free Course Guide</button>
+    <section class="py-14 sm:py-16 bg-white dark:bg-navy-surface/60 border-t border-slate-200/80 dark:border-white/10 transition-colors">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-electric dark:text-electric-bright">Before You Enroll</p>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy dark:text-white mt-1.5">Common Admissions Questions</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="rounded-2xl p-5 sm:p-6 bg-electric-ice/60 dark:bg-navy border border-electric/15 dark:border-white/10">
+            <h3 class="font-display font-bold text-base text-navy dark:text-white">How fast do I get onboarded?</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Once your payment is confirmed, our team emails your cohort confirmation within 24 hours along with your private community invite and class timetable.</p>
+          </div>
+          <div class="rounded-2xl p-5 sm:p-6 bg-electric-ice/60 dark:bg-navy border border-electric/15 dark:border-white/10">
+            <h3 class="font-display font-bold text-base text-navy dark:text-white">Can I switch courses later?</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">Yes! Message <strong class="text-navy dark:text-white">support@marviontech.org</strong> before your cohort begins and we will smoothly move your registration to another course.</p>
+          </div>
+          <div class="rounded-2xl p-5 sm:p-6 bg-electric-ice/60 dark:bg-navy border border-electric/15 dark:border-white/10">
+            <h3 class="font-display font-bold text-base text-navy dark:text-white">What equipment do I need?</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">A standard laptop or desktop computer with a steady internet connection is all you need—every class and project runs 100% online.</p>
           </div>
         </div>
       </div>
@@ -747,14 +632,14 @@
   </main>
 
   <!-- ======================================================================= -->
-  <!-- 13. RESPONSIVE FOOTER (1-Col Mobile · 2/4-Col Tablet · 12-Col Laptop)   -->
+  <!-- 6. MAINTAINED MARVIONTECH FOOTER (Courses, Academy, Help, Connect)      -->
   <!-- ======================================================================= -->
   <footer class="bg-navy-dark dark:bg-navy-deeper text-slate-300 pt-14 sm:pt-16 pb-10 border-t border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-12 gap-9 lg:gap-8 pb-12 border-b border-white/10">
         <!-- Brand Column -->
         <div class="sm:col-span-2 md:col-span-4 lg:col-span-4 space-y-4">
-          <a href="#home" class="inline-flex items-center gap-2.5">
+          <a href="index.html#home" class="inline-flex items-center gap-2.5">
             <img data-marvion-logo="true" alt="MarvionTech Logo" class="h-10 w-auto bg-white rounded-lg p-1" />
             <div class="leading-none">
               <div class="font-display font-extrabold text-lg text-white">MARVION<span class="text-electric-bright">TECH</span></div>
@@ -770,12 +655,12 @@
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-display font-bold text-white text-xs sm:text-sm uppercase tracking-wider">Courses</h4>
           <ul class="space-y-2 text-sm text-slate-400">
-            <li><a href="#courses" class="hover:text-electric-bright transition-colors">Artificial Intelligence</a></li>
-            <li><a href="#courses" class="hover:text-electric-bright transition-colors">Data Analysis</a></li>
-            <li><a href="#courses" class="hover:text-electric-bright transition-colors">AI Automation</a></li>
-            <li><a href="#courses" class="hover:text-electric-bright transition-colors">Social Media Management</a></li>
-            <li><a href="#courses" class="hover:text-electric-bright transition-colors">Virtual Assistance</a></li>
-            <li><a href="#courses" class="hover:text-electric-bright transition-colors">Graphics Design &amp; Video Editing</a></li>
+            <li><button type="button" onclick="jumpToCourse('ai')" class="hover:text-electric-bright transition-colors text-left">Artificial Intelligence</button></li>
+            <li><button type="button" onclick="jumpToCourse('data')" class="hover:text-electric-bright transition-colors text-left">Data Analysis</button></li>
+            <li><button type="button" onclick="jumpToCourse('automation')" class="hover:text-electric-bright transition-colors text-left">AI Automation</button></li>
+            <li><button type="button" onclick="jumpToCourse('smm')" class="hover:text-electric-bright transition-colors text-left">Social Media Management</button></li>
+            <li><button type="button" onclick="jumpToCourse('va')" class="hover:text-electric-bright transition-colors text-left">Virtual Assistance</button></li>
+            <li><button type="button" onclick="jumpToCourse('graphics')" class="hover:text-electric-bright transition-colors text-left">Graphics Design &amp; Video Editing</button></li>
           </ul>
         </div>
 
@@ -783,21 +668,21 @@
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-display font-bold text-white text-xs sm:text-sm uppercase tracking-wider">Academy</h4>
           <ul class="space-y-2 text-sm text-slate-400">
-            <li><a href="#mission" class="hover:text-electric-bright transition-colors">Our Mission</a></li>
-            <li><a href="#certificate" class="hover:text-electric-bright transition-colors">Verified Certificate</a></li>
-            <li><a href="#register" class="hover:text-electric-bright transition-colors">How to Register</a></li>
-            <li><a href="#faq" class="hover:text-electric-bright transition-colors">FAQs</a></li>
+            <li><a href="index.html#mission" class="hover:text-electric-bright transition-colors">Our Mission</a></li>
+            <li><a href="index.html#certificate" class="hover:text-electric-bright transition-colors">Verified Certificate</a></li>
+            <li><a href="index.html#register" class="hover:text-electric-bright transition-colors">How to Register</a></li>
+            <li><a href="index.html#faq" class="hover:text-electric-bright transition-colors">FAQs</a></li>
           </ul>
         </div>
 
-        <!-- Help Column -->
+        <!-- Help Column (Maintained: About, Terms, Privacy, Refund) -->
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-display font-bold text-white text-xs sm:text-sm uppercase tracking-wider">Help</h4>
           <ul class="space-y-2 text-sm text-slate-400">
-            <li><button onclick="openHelpModal('about')" class="hover:text-electric-bright transition-colors text-left">About MarvionTech</button></li>
-            <li><a href="https://marviontech.org/terms" class="hover:text-electric-bright transition-colors">Terms of Service</a></li>
-            <li><a href="https://marviontech.org/privacy" class="hover:text-electric-bright transition-colors">Privacy Policy</a></li>
-            <li><a href="https://marviontech.org/refund" class="hover:text-electric-bright transition-colors">Refund Policy</a></li>
+            <li><button type="button" onclick="openHelpModal('about')" class="hover:text-electric-bright transition-colors text-left">About MarvionTech</button></li>
+            <li><button type="button" onclick="openHelpModal('terms')" class="hover:text-electric-bright transition-colors text-left">Terms of Service</button></li>
+            <li><button type="button" onclick="openHelpModal('privacy')" class="hover:text-electric-bright transition-colors text-left">Privacy Policy</button></li>
+            <li><button type="button" onclick="openHelpModal('refund')" class="hover:text-electric-bright transition-colors text-left">Refund Policy</button></li>
           </ul>
         </div>
 
@@ -809,7 +694,7 @@
             <li>Email: <a href="mailto:support@marviontech.org" class="text-white hover:text-electric-bright">support@marviontech.org</a></li>
             <li>WhatsApp: <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="text-white hover:text-electric-bright">+234 800 000 0000</a></li>
           </ul>
-          <button onclick="openGuideModal()" class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-electric-bright hover:underline">Download Course Guide →</button>
+          <button type="button" onclick="openGuideModal()" class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-electric-bright hover:underline">Download Course Guide →</button>
         </div>
       </div>
 
@@ -821,7 +706,7 @@
   </footer>
 
   <!-- ======================================================================= -->
-  <!-- 14. FREE COURSE GUIDE MODAL                                             -->
+  <!-- 7. FREE COURSE GUIDE MODAL                                              -->
   <!-- ======================================================================= -->
   <div id="guide-modal" role="dialog" aria-modal="true" aria-labelledby="guide-modal-heading" class="modal-backdrop fixed inset-0 z-50 bg-navy-deeper/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4" onclick="backdropClose(event, 'guide-modal')">
     <div class="modal-dialog bg-white dark:bg-navy rounded-3xl max-w-md w-full p-5 sm:p-8 shadow-2xl border border-transparent dark:border-white/15 relative max-h-[90dvh] overflow-y-auto">
@@ -860,7 +745,7 @@
   </div>
 
   <!-- ======================================================================= -->
-  <!-- 15. HELP / LEGAL INFO MODAL (About MarvionTech)                         -->
+  <!-- 8. HELP / LEGAL INFO MODAL (About, Terms, Privacy, Refund)              -->
   <!-- ======================================================================= -->
   <div id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-modal-title" class="modal-backdrop fixed inset-0 z-50 bg-navy-deeper/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4" onclick="backdropClose(event, 'help-modal')">
     <div class="modal-dialog bg-white dark:bg-navy rounded-3xl max-w-2xl w-full p-5 sm:p-8 shadow-2xl border border-transparent dark:border-white/15 relative max-h-[86dvh] overflow-y-auto">
@@ -878,72 +763,10 @@
   </div>
 
   <!-- ======================================================================= -->
-  <!-- APPLICATION DATA & INTERACTIVE SCRIPTS                                  -->
+  <!-- APPLICATION DATA & ENROLLMENT INTERACTIVITY                             -->
   <!-- ======================================================================= -->
   <script>
-    const ENROLL_BASE_URL = 'https://www.marviontech.org/enroll';
-
-    // 1. Hero Virtual Studio Previews
-    const HERO_PREVIEWS = {
-      ai: {
-        courseId: 'ai',
-        badge: 'Course 01 · 10 Weeks',
-        title: 'Artificial Intelligence',
-        price: '₦75,000',
-        file: 'ai_assistant_workflow.py',
-        lines: [
-          'from marvion.ai import SmartAgent, KnowledgeHub',
-          'hub = KnowledgeHub.connect("cohort_project_docs")',
-          'agent = SmartAgent(model="next-gen", memory=hub)',
-          '# Status: Live Capstone Deployed ✓'
-        ],
-        outcome: 'Build & deploy intelligent AI applications'
-      },
-      data: {
-        courseId: 'data',
-        badge: 'Course 02 · 10 Weeks',
-        title: 'Data Analysis',
-        price: '₦70,000',
-        file: 'revenue_insights.sql',
-        lines: [
-          'SELECT region, SUM(revenue) AS total_sales',
-          'FROM quarterly_orders WHERE status = "closed"',
-          'GROUP BY region ORDER BY total_sales DESC;',
-          '-- Synced to Executive Power BI Dashboard ✓'
-        ],
-        outcome: 'Transform raw datasets into clear decisions'
-      },
-      auto: {
-        courseId: 'automation',
-        badge: 'Course 03 · 6 Weeks',
-        title: 'AI Automation',
-        price: '₦45,000',
-        file: 'lead_router_flow.json',
-        lines: [
-          '{ "trigger": "New Client Form Submitted",',
-          '  "ai_step": "Qualify & Draft Custom Reply",',
-          '  "action": "Sync CRM + Notify WhatsApp" }',
-          '// Saves 14+ manual hours every week ✓'
-        ],
-        outcome: 'Automate business operations without heavy code'
-      },
-      design: {
-        courseId: 'graphics',
-        badge: 'Creative & Media · 6 Weeks',
-        title: 'Graphics Design & Video Editing',
-        price: 'From ₦45,000',
-        file: 'brand_launch_reel.timeline',
-        lines: [
-          'TRACK 01: Brand Identity & Typography System',
-          'TRACK 02: High-Retention Cuts & Motion Graphics',
-          'TRACK 03: Color Grading + Studio Audio Mix',
-          '// Exported 4K Portfolio Campaign ✓'
-        ],
-        outcome: 'Craft visuals & stories brands love to hire'
-      }
-    };
-
-    // 2. All 7 MarvionTech Online Courses
+    // 1. All 7 MarvionTech Courses (Matching index.html Exactly)
     const COURSES = [
       {
         id: 'ai',
@@ -952,17 +775,13 @@
         catLabel: 'Tech & AI',
         name: 'Artificial Intelligence',
         duration: '10 Weeks',
-        fee: '₦75,000',
+        feeNum: 75000,
         summary: 'Master modern AI foundations, prompt engineering, Python essentials, and smart assistant workflows to build practical AI-powered products.',
-        modules: [
-          'AI Landscape, Prompt Engineering & Practical Python',
-          'How Modern Language Models & Generative Tools Work',
-          'Connecting AI Models to Custom Knowledge & Documents',
-          'Designing Reliable AI Agents & Quality Testing',
-          'Live Capstone: Ship a Portfolio-Ready AI Project'
-        ],
-        outcome: 'Deployed AI App + Certificate',
-        prereq: 'No coding background required'
+        highlights: [
+          'Prompt Engineering & Practical Python',
+          'Connecting AI Models to Custom Knowledge',
+          'Live Capstone: Deployed AI App + Certificate'
+        ]
       },
       {
         id: 'data',
@@ -971,17 +790,13 @@
         catLabel: 'Tech & AI',
         name: 'Data Analysis',
         duration: '10 Weeks',
-        fee: '₦70,000',
+        feeNum: 70000,
         summary: 'Turn scattered spreadsheets and business records into sharp visual stories using Excel, SQL, Power BI, and introductory Python.',
-        modules: [
-          'Structured Thinking & Advanced Excel Cleaning',
-          'Querying Real Databases with SQL',
-          'Interactive Business Dashboards in Power BI',
-          'Data Storytelling & Executive Presentation Skills',
-          'Live Capstone: End-to-End Business Analytics Portfolio'
-        ],
-        outcome: 'Executive Dashboard Portfolio + Certificate',
-        prereq: 'Basic computer literacy'
+        highlights: [
+          'Advanced Excel Cleaning & SQL Querying',
+          'Executive Business Dashboards in Power BI',
+          'Live Capstone: Analytics Portfolio + Certificate'
+        ]
       },
       {
         id: 'automation',
@@ -990,17 +805,13 @@
         catLabel: 'Tech & AI',
         name: 'AI Automation',
         duration: '6 Weeks',
-        fee: '₦45,000',
+        feeNum: 45000,
         summary: 'Eliminate repetitive manual work by connecting everyday business apps with intelligent, self-running no-code workflows.',
-        modules: [
-          'Automation Architecture & Trigger-Action Logic',
-          'Building Smart Pipelines with Make, Zapier & n8n',
-          'Integrating AI Models into Customer & Sales Flows',
-          'Error Handling, Webhooks & Client Delivery',
-          'Live Capstone: Multi-Step Business Automation System'
-        ],
-        outcome: 'Working Automation Suite + Certificate',
-        prereq: 'No coding background required'
+        highlights: [
+          'Smart Pipelines in Make, Zapier & n8n',
+          'Integrating AI into Client & Sales Flows',
+          'Live Capstone: Automation Suite + Certificate'
+        ]
       },
       {
         id: 'smm',
@@ -1009,17 +820,13 @@
         catLabel: 'Digital Business',
         name: 'Social Media Management',
         duration: '6 Weeks',
-        fee: '₦45,000',
-        summary: 'Grow digital audiences with intention, combining brand strategy, persuasive copy, content calendars, paid campaigns, and performance analytics.',
-        modules: [
-          'Audience Positioning & Multi-Platform Brand Strategy',
-          'High-Converting Content Systems & Copywriting',
-          'Community Growth, Scheduling & AI Content Workflows',
-          'Meta Ads Essentials & Monthly Analytics Reporting',
-          'Live Capstone: 30-Day Brand Growth Campaign'
-        ],
-        outcome: 'Brand Strategy Deck + Certificate',
-        prereq: 'Open to complete beginners'
+        feeNum: 45000,
+        summary: 'Grow digital audiences with intention—combining brand strategy, persuasive copy, content calendars, paid campaigns, and performance analytics.',
+        highlights: [
+          'Multi-Platform Strategy & Copywriting Systems',
+          'Meta Ads Essentials & Monthly Reporting',
+          'Live Capstone: 30-Day Brand Campaign + Certificate'
+        ]
       },
       {
         id: 'va',
@@ -1028,17 +835,13 @@
         catLabel: 'Digital Business',
         name: 'Virtual Assistance',
         duration: '6 Weeks',
-        fee: '₦40,000',
+        feeNum: 40000,
         summary: 'Become a trusted remote operations partner for global founders by mastering executive admin, cloud workspaces, and client communication.',
-        modules: [
-          'Executive Inbox, Calendar & Travel Coordination',
-          'Workspace Mastery: Notion, Google Workspace & Trello',
-          'Research, Documentation & AI Productivity Tools',
-          'Client Onboarding, Pricing & Remote Job Positioning',
-          'Live Capstone: Executive Operations Playbook'
-        ],
-        outcome: 'VA Service Portfolio + Certificate',
-        prereq: 'Open to complete beginners'
+        highlights: [
+          'Executive Inbox, Calendar & Client Systems',
+          'Notion, Google Workspace & AI Productivity',
+          'Live Capstone: VA Service Portfolio + Certificate'
+        ]
       },
       {
         id: 'graphics',
@@ -1047,17 +850,13 @@
         catLabel: 'Creative & Media',
         name: 'Graphics Design',
         duration: '6 Weeks',
-        fee: '₦45,000',
+        feeNum: 45000,
         summary: 'Communicate ideas visually with confidence. Master color harmony, typography, layout grids, brand identity, and standout social creatives.',
-        modules: [
-          'Core Design Principles, Color Theory & Typography',
-          'Digital Design Workflows in Photoshop, Illustrator & Figma',
-          'Social Media Campaigns, Flyers & Marketing Assets',
-          'Logo Systems & Visual Brand Guidelines',
-          'Live Capstone: Complete Brand Identity Showcase'
-        ],
-        outcome: 'Behance-Ready Design Portfolio + Certificate',
-        prereq: 'Open to complete beginners'
+        highlights: [
+          'Color Theory, Typography & Layout Grids',
+          'Photoshop, Illustrator & Figma Workflows',
+          'Live Capstone: Brand Identity Kit + Certificate'
+        ]
       },
       {
         id: 'video',
@@ -1066,81 +865,17 @@
         catLabel: 'Creative & Media',
         name: 'Video Editing',
         duration: '6 Weeks',
-        fee: '₦50,000',
+        feeNum: 50000,
         summary: 'Transform raw footage into crisp, scroll-stopping videos through storytelling, pacing, motion graphics, sound mixing, and color grading.',
-        modules: [
-          'Storyboarding, Cutting Rhythm & Narrative Flow',
-          'Editing Workflows in CapCut Pro & Adobe Premiere Pro',
-          'Clean Audio Mixing, Captions & Dynamic Transitions',
-          'Color Correction, B-Roll & Short-Form Optimization',
-          'Live Capstone: Commercial & Social Showreel'
-        ],
-        outcome: 'Edited Video Showreel + Certificate',
-        prereq: 'Open to complete beginners'
+        highlights: [
+          'Cutting Rhythm in CapCut Pro & Premiere Pro',
+          'Clean Audio Mixing, Captions & Color Grading',
+          'Live Capstone: Commercial Showreel + Certificate'
+        ]
       }
     ];
 
-    // 3. Exact 4-Step Registration Flow
-    const STEPS = [
-      {
-        num: '01',
-        title: 'Choose your course',
-        short: 'Select one of our 7 live online courses that matches your career vision.',
-        status: 'ACTIVE STEP',
-        desc: 'Explore Artificial Intelligence, Data Analysis, AI Automation, Social Media Management, Virtual Assistance, Graphics Design, or Video Editing.',
-        chips: ['7 Online Courses', 'Beginner Friendly', 'Mentor Guided']
-      },
-      {
-        num: '02',
-        title: 'Complete payment',
-        short: 'Submit your enrollment details and pay in full or via our flexible installment plan.',
-        status: 'STEP 02',
-        desc: 'Choose between a convenient one-time tuition payment or a 2-part installment option to immediately reserve your seat.',
-        chips: ['Full Payment', '2-Part Installment', 'Instant Receipt']
-      },
-      {
-        num: '03',
-        title: 'Confirm your Cohort',
-        short: 'Receive your official confirmation email with your cohort dates and live class links.',
-        status: 'STEP 03',
-        desc: 'Once payment is verified, our admissions desk confirms your cohort placement and dispatches your personalized welcome email.',
-        chips: ['Cohort Assignment', 'Schedule Sent', 'Seat Confirmed']
-      },
-      {
-        num: '04',
-        title: 'Get onboarded',
-        short: 'Join your online cohort community, access learning tools, and begin building on day one.',
-        status: 'FINAL STEP',
-        desc: 'Meet your mentor and fellow learners inside the private cohort community, grab your starter toolkit, and start creating real projects.',
-        chips: ['Live Class Links', 'Cohort Community', 'Mentor Kickoff']
-      }
-    ];
-
-    // 4. Frequently Asked Questions (100% Online)
-    const FAQS = [
-      {
-        q: 'Are all MarvionTech classes completely online?',
-        a: 'Yes! MarvionTech operates 100% online. All lectures, live Q&A sessions, project critiques, and community discussions take place virtually so you can learn comfortably from anywhere.'
-      },
-      {
-        q: 'Do I need previous tech experience before enrolling?',
-        a: 'Not at all. Each of our 7 courses starts with clear fundamentals before progressing into hands-on projects. All you need is a laptop or computer, reliable internet, and commitment.'
-      },
-      {
-        q: 'Can I pay my course fee in installments?',
-        a: 'Yes. We offer both full payment and a convenient 2-part installment plan across all courses so you can begin learning without delay.'
-      },
-      {
-        q: 'What happens if I miss a live online session?',
-        a: 'Every live class is recorded and shared exclusively with your cohort group, so you can catch up at your convenience and still submit your weekly project.'
-      },
-      {
-        q: 'Will I receive a certificate after completing my course?',
-        a: 'Yes. Every learner who completes their course modules and final project earns a verified digital MarvionTech Certificate of Completion alongside their finished portfolio.'
-      }
-    ];
-
-    // 5. Help Modal Document (About MarvionTech)
+    // 2. Maintained Help Section Documents (About, Terms, Privacy, Refund)
     const HELP_DOCS = {
       about: {
         tag: 'About Us',
@@ -1150,10 +885,51 @@
           'We bridge the gap between theoretical learning and modern digital work by delivering mentor-led, live virtual courses across Artificial Intelligence, Data Analysis, AI Automation, Social Media Management, Virtual Assistance, Graphics Design, and Video Editing.',
           'Our commitment is straightforward: give learners from every background clear instruction, hands-on portfolio projects, and supportive virtual communities so they can thrive in the global remote economy.'
         ]
+      },
+      terms: {
+        tag: 'Legal Policy',
+        title: 'Terms of Service',
+        paragraphs: [
+          'By enrolling in any MarvionTech online course or using marviontech.org, you agree to abide by our learner code of conduct, academic integrity standards, and course participation guidelines.',
+          'All curriculum materials, live session recordings, templates, and project frameworks shared within your cohort are intended strictly for personal educational use and may not be resold or redistributed publicly.',
+          'Learners are responsible for ensuring stable internet access and completing scheduled installment payments on time to maintain uninterrupted access to live cohort classes and certification.'
+        ]
+      },
+      privacy: {
+        tag: 'Data Protection',
+        title: 'Privacy Policy',
+        paragraphs: [
+          'MarvionTech respects your privacy and collects only the information necessary to process your enrollment, confirm your cohort placement, and share course schedules—such as your name, email address, and WhatsApp contact.',
+          'We never sell, rent, or trade your personal information to third-party marketers. Communication from MarvionTech is limited to course updates, cohort onboarding, and requested syllabus guides.',
+          'You may request an update or removal of your personal contact details at any time by writing to support@marviontech.org.'
+        ]
+      },
+      refund: {
+        tag: 'Billing & Tuition',
+        title: 'Refund Policy',
+        paragraphs: [
+          'We want every learner to enroll with full confidence. If your schedule changes before your cohort begins, you may request a full refund or a free deferment to the next cohort up to 7 days before the cohort start date.',
+          'Requests submitted less than 7 days before orientation or within the first 3 days of live classes are eligible for a course transfer or cohort deferral, subject to seat availability.',
+          'Once a learner has completed the first week of live instruction and accessed downloadable cohort toolkits, tuition payments become non-refundable. For assistance, contact support@marviontech.org.'
+        ]
       }
     };
 
-    // Dark Mode Switcher (Safe Storage Handling)
+    // Enrollment State
+    let selectedCourseId = 'ai';
+    let selectedFormat = 'cohort';
+    let selectedPlan = 'full';
+    let activeFilterCat = 'all';
+
+    function formatNaira(amount) {
+      return '₦' + Number(amount).toLocaleString('en-NG');
+    }
+
+    function getSelectedCourse() {
+      return COURSES.find(function (c) { return c.id === selectedCourseId; }) || COURSES[0];
+    }
+
+    // Dark Mode Switcher
     function toggleDarkMode() {
       const isDark = document.documentElement.classList.toggle('dark');
       try {
@@ -1163,7 +939,7 @@
       }
     }
 
-    // Inject Base64 Logo into All Brand Image Slots
+    // Inject Base64 Logo
     function applyBase64Logos() {
       if (!window.MARVION_LOGO_BASE64) return;
       document.querySelectorAll('img[data-marvion-logo="true"]').forEach(function (img) {
@@ -1171,186 +947,191 @@
       });
     }
 
-    // Render Hero Studio Preview
-    function renderHeroPreview(key) {
-      const data = HERO_PREVIEWS[key];
-      const box = document.getElementById('hero-preview-body');
-      if (!data || !box) return;
-      box.innerHTML =
-        '<div class="panel-animate space-y-3.5 sm:space-y-4">' +
-          '<div class="flex items-start justify-between gap-3">' +
-            '<div class="min-w-0">' +
-              '<p class="text-[10.5px] sm:text-[11px] font-bold uppercase tracking-wider text-electric-bright">' + data.badge + '</p>' +
-              '<h3 class="font-display font-bold text-base sm:text-lg text-white mt-0.5 leading-snug">' + data.title + '</h3>' +
-            '</div>' +
-            '<span class="px-2.5 sm:px-3 py-1 rounded-lg bg-white/10 text-xs sm:text-sm font-bold text-white shrink-0">' + data.price + '</span>' +
-          '</div>' +
-          '<div class="rounded-2xl bg-navy-dark/90 border border-white/10 p-3.5 sm:p-4 font-mono text-[11px] sm:text-xs leading-relaxed text-slate-200 overflow-x-auto">' +
-            '<div class="flex items-center justify-between gap-2 text-[10px] sm:text-[11px] text-slate-400 pb-2 mb-2 border-b border-white/10 min-w-[240px]">' +
-              '<span class="truncate">' + data.file + '</span>' +
-              '<span class="text-emerald-400 shrink-0">● Live Project</span>' +
-            '</div>' +
-            '<div class="space-y-0.5 min-w-[240px]">' +
-              data.lines.map(function (line, i) {
-                const cls = i === data.lines.length - 1 ? 'text-emerald-400' : 'text-sky-200';
-                return '<div class="' + cls + ' whitespace-nowrap">' + line + '</div>';
-              }).join('') +
-            '</div>' +
-          '</div>' +
-          '<div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 text-xs bg-white/5 rounded-xl px-3.5 py-2.5 border border-white/10">' +
-            '<span class="text-slate-300 leading-snug">' + data.outcome + '</span>' +
-            '<a href="' + ENROLL_BASE_URL + '?course=' + data.courseId + '" class="font-bold text-electric-bright hover:underline shrink-0">Enroll →</a>' +
-          '</div>' +
-        '</div>';
-    }
-
-    // Render 7 Courses with Fluid Accordions
-    let currentCategory = 'all';
-    let allExpanded = false;
-    function renderCourses() {
-      const grid = document.getElementById('courses-grid');
+    // Render Clickable 7-Course Selection Grid
+    function renderSelectableCourses() {
+      const grid = document.getElementById('selectable-courses-grid');
       if (!grid) return;
-      const items = currentCategory === 'all' ? COURSES : COURSES.filter(function (c) { return c.category === currentCategory; });
+      const items = activeFilterCat === 'all' ? COURSES : COURSES.filter(function (c) { return c.category === activeFilterCat; });
+
       grid.innerHTML = items.map(function (c) {
+        const isSelected = c.id === selectedCourseId;
         return (
-          '<article class="course-card card-lift rounded-3xl bg-white dark:bg-navy border border-slate-200/90 dark:border-white/10 hover:border-electric/50 p-5 sm:p-6 lg:p-7 shadow-card flex flex-col justify-between min-w-0 panel-animate">' +
-            '<div>' +
-              '<div class="flex flex-wrap items-center justify-between gap-2">' +
-                '<span class="px-3 py-1 rounded-full bg-electric-soft dark:bg-electric/20 text-electric-dark dark:text-electric-bright text-xs font-bold">' + c.catLabel + '</span>' +
-                '<span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Course ' + c.num + ' · ' + c.duration + '</span>' +
+          '<button type="button" onclick="selectCourse(\'' + c.id + '\')" class="text-left p-4 rounded-2xl border transition-all flex flex-col justify-between gap-2 ' +
+            (isSelected
+              ? 'border-2 border-electric bg-electric-ice/80 dark:bg-electric/15 shadow-card'
+              : 'border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark/60 hover:border-electric/60') + '">' +
+            '<div class="w-full">' +
+              '<div class="flex items-center justify-between gap-2">' +
+                '<span class="text-[10.5px] font-bold uppercase tracking-wider ' + (isSelected ? 'text-electric dark:text-electric-bright' : 'text-slate-400') + '">' + c.catLabel + '</span>' +
+                '<span class="w-5 h-5 rounded-full flex items-center justify-center text-[11px] font-bold ' + (isSelected ? 'bg-electric text-white' : 'border border-slate-300 dark:border-white/25 text-transparent') + '">✓</span>' +
               '</div>' +
-              '<div class="flex flex-wrap sm:flex-nowrap items-start justify-between gap-3 mt-4">' +
-                '<h3 class="font-display font-extrabold text-xl sm:text-2xl text-navy dark:text-white leading-snug">' + c.name + '</h3>' +
-                '<div class="sm:text-right shrink-0">' +
-                  '<div class="font-display font-extrabold text-lg text-electric dark:text-electric-bright">' + c.fee + '</div>' +
-                  '<div class="text-[11px] text-slate-400">Full or 2-part</div>' +
-                '</div>' +
-              '</div>' +
-              '<p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">' + c.summary + '</p>' +
-              '<div class="flex flex-wrap gap-2 mt-4 text-xs font-medium text-slate-500 dark:text-slate-300">' +
-                '<span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/10">100% Live Online</span>' +
-                '<span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/10">' + c.outcome + '</span>' +
-              '</div>' +
-              '<div id="syllabus-' + c.id + '" class="accordion-panel ' + (allExpanded ? 'is-open' : '') + '">' +
-                '<div class="accordion-inner">' +
-                  '<div class="mt-5 pt-5 border-t border-slate-100 dark:border-white/10 space-y-3">' +
-                    '<p class="text-xs font-bold uppercase tracking-wider text-navy dark:text-electric-bright">What You Will Build &amp; Master</p>' +
-                    '<ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">' +
-                      c.modules.map(function (m) {
-                        return '<li class="flex items-start gap-2"><span class="text-electric dark:text-electric-bright font-bold mt-0.5">✓</span><span>' + m + '</span></li>';
-                      }).join('') +
-                    '</ul>' +
-                    '<p class="text-xs text-slate-500 dark:text-slate-400 pt-1"><strong class="text-navy dark:text-white">Prerequisite:</strong> ' + c.prereq + '</p>' +
-                  '</div>' +
-                '</div>' +
-              '</div>' +
+              '<div class="font-display font-bold text-base text-navy dark:text-white mt-1 leading-snug">' + c.name + '</div>' +
             '</div>' +
-            '<div class="mt-6 pt-4 border-t border-slate-100 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">' +
-              '<button onclick="toggleCourse(\'' + c.id + '\')" class="min-h-[42px] text-sm font-semibold text-navy dark:text-slate-200 hover:text-electric dark:hover:text-electric-bright transition-colors inline-flex items-center gap-1">' +
-                '<span id="btn-text-' + c.id + '">' + (allExpanded ? 'Hide syllabus' : 'View syllabus') + '</span>' +
-                '<span id="btn-icon-' + c.id + '" class="transition-transform duration-300 ' + (allExpanded ? 'rotate-180' : '') + '">▾</span>' +
-              '</button>' +
-              '<a href="' + ENROLL_BASE_URL + '?course=' + c.id + '" class="min-h-[42px] px-5 py-2.5 rounded-xl bg-electric hover:bg-electric-dark text-white text-sm font-semibold shadow-glow transition-all inline-flex items-center justify-center">Enroll Now</a>' +
-            '</div>' +
-          '</article>'
-        );
-      }).join('');
-    }
-
-    function toggleCourse(id) {
-      const panel = document.getElementById('syllabus-' + id);
-      const txt = document.getElementById('btn-text-' + id);
-      const icon = document.getElementById('btn-icon-' + id);
-      if (!panel) return;
-      const isOpen = panel.classList.toggle('is-open');
-      txt.textContent = isOpen ? 'Hide syllabus' : 'View syllabus';
-      icon.classList.toggle('rotate-180', isOpen);
-    }
-
-    function toggleAllCourses() {
-      allExpanded = !allExpanded;
-      document.getElementById('toggle-all-btn').textContent = allExpanded ? 'Collapse all syllabi' : 'Expand all syllabi';
-      renderCourses();
-    }
-
-    // Render 4-Step Interactive Registration Flow
-    let activeStepIdx = 0;
-    function renderSteps() {
-      const list = document.getElementById('register-steps-list');
-      if (!list) return;
-      list.innerHTML = STEPS.map(function (s, idx) {
-        const active = idx === activeStepIdx;
-        return (
-          '<button onclick="selectStep(' + idx + ')" class="w-full text-left p-4 sm:p-5 rounded-2xl border transition-all duration-300 flex items-start gap-3.5 sm:gap-4 ' +
-            (active
-              ? 'bg-electric-ice dark:bg-electric/15 border-electric shadow-card'
-              : 'bg-white dark:bg-navy border-slate-200 dark:border-white/10 hover:border-electric/50') + '">' +
-            '<div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl shrink-0 flex items-center justify-center font-display font-extrabold text-sm transition-colors ' +
-              (active ? 'bg-electric text-white shadow-glow' : 'bg-slate-100 dark:bg-white/10 text-navy dark:text-white') + '">' + s.num + '</div>' +
-            '<div class="min-w-0">' +
-              '<h3 class="font-display font-bold text-base sm:text-lg text-navy dark:text-white">' + s.title + '</h3>' +
-              '<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">' + s.short + '</p>' +
+            '<div class="flex items-center justify-between gap-2 pt-2 border-t border-slate-100 dark:border-white/10 text-xs w-full">' +
+              '<span class="text-slate-500 dark:text-slate-400">' + c.duration + ' · Online</span>' +
+              '<span class="font-display font-extrabold text-sm text-electric dark:text-electric-bright">' + formatNaira(c.feeNum) + '</span>' +
             '</div>' +
           '</button>'
         );
       }).join('');
-
-      const cur = STEPS[activeStepIdx];
-      document.getElementById('step-badge').textContent = 'STEP ' + cur.num + ' / 04';
-      document.getElementById('step-preview-panel').innerHTML =
-        '<div class="panel-animate space-y-4">' +
-          '<span class="inline-block px-3 py-1 rounded-full bg-electric/20 text-electric-bright text-[11px] sm:text-xs font-bold tracking-wider">' + cur.status + '</span>' +
-          '<h3 class="font-display font-extrabold text-xl sm:text-2xl lg:text-3xl text-white">' + cur.num + '. ' + cur.title + '</h3>' +
-          '<p class="text-slate-300 text-sm sm:text-base leading-relaxed">' + cur.desc + '</p>' +
-          '<div class="flex flex-wrap gap-2 pt-2">' +
-            cur.chips.map(function (chip) {
-              return '<span class="px-3 py-1.5 rounded-xl bg-white/10 border border-white/10 text-xs font-semibold text-sky-100">✓ ' + chip + '</span>';
-            }).join('') +
-          '</div>' +
-        '</div>';
     }
 
-    function selectStep(idx) {
-      activeStepIdx = idx;
-      renderSteps();
-    }
+    // Update Sticky Live Order Summary & Submit CTA
+    function updateSummaryCard() {
+      const course = getSelectedCourse();
+      const dueNow = selectedPlan === 'installment' ? Math.round(course.feeNum / 2) : course.feeNum;
+      const balanceLater = course.feeNum - dueNow;
 
-    // Render Fluid FAQ Accordions
-    function renderFaqs() {
-      const container = document.getElementById('faq-list');
-      if (!container) return;
-      container.innerHTML = FAQS.map(function (f, i) {
-        return (
-          '<div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy overflow-hidden transition-colors hover:border-electric/50">' +
-            '<button onclick="toggleFaq(' + i + ')" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4">' +
-              '<span class="font-display font-bold text-sm sm:text-base text-navy dark:text-white leading-snug">' + f.q + '</span>' +
-              '<span id="faq-icon-' + i + '" class="w-7 h-7 rounded-full bg-electric-ice dark:bg-electric/20 text-electric dark:text-electric-bright flex items-center justify-center font-bold shrink-0 transition-transform duration-300">+</span>' +
-            '</button>' +
-            '<div id="faq-panel-' + i + '" class="accordion-panel">' +
-              '<div class="accordion-inner px-5 sm:px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">' + f.a + '</div>' +
-            '</div>' +
-          '</div>'
-        );
+      document.getElementById('summary-cat-badge').textContent = course.catLabel;
+      document.getElementById('summary-meta').textContent = 'Course ' + course.num + ' · ' + course.duration + ' · 100% Live Online';
+      document.getElementById('summary-course-name').textContent = course.name;
+      document.getElementById('summary-course-desc').textContent = course.summary;
+      document.getElementById('summary-highlights').innerHTML = course.highlights.map(function (h) {
+        return '<li class="flex items-start gap-2"><span class="text-electric-bright font-bold">✦</span><span>' + h + '</span></li>';
       }).join('');
+
+      document.getElementById('summary-format-label').textContent =
+        selectedFormat === 'private' ? '1-on-1 Virtual Mentorship' : 'Live Online Cohort';
+      document.getElementById('summary-total-fee').textContent = formatNaira(course.feeNum);
+      document.getElementById('summary-plan-label').textContent =
+        selectedPlan === 'installment' ? '2-Part Installment (50%)' : 'Full Payment (100%)';
+
+      const balRow = document.getElementById('summary-balance-row');
+      if (selectedPlan === 'installment') {
+        balRow.classList.remove('hidden');
+        document.getElementById('summary-balance-fee').textContent = formatNaira(balanceLater);
+      } else {
+        balRow.classList.add('hidden');
+      }
+
+      document.getElementById('summary-due-today').textContent = formatNaira(dueNow);
+      document.getElementById('submit-enroll-btn').textContent =
+        selectedPlan === 'installment'
+          ? 'Continue to Complete Payment (1st Installment: ' + formatNaira(dueNow) + ') →'
+          : 'Continue to Complete Payment — ' + formatNaira(dueNow) + ' →';
     }
 
-    function toggleFaq(idx) {
-      const panel = document.getElementById('faq-panel-' + idx);
-      const icon = document.getElementById('faq-icon-' + idx);
-      if (!panel) return;
-      const open = panel.classList.toggle('is-open');
-      icon.style.transform = open ? 'rotate(45deg)' : 'rotate(0deg)';
+    function selectCourse(id) {
+      selectedCourseId = id;
+      renderSelectableCourses();
+      updateSummaryCard();
     }
 
-    // Live Certificate Preview Updater
-    function updateCertPreview() {
-      const name = document.getElementById('cert-name-input').value.trim() || 'Your Full Name';
-      const course = document.getElementById('cert-course-input').value;
-      document.getElementById('cert-preview-name').textContent = name;
-      document.getElementById('cert-preview-course').textContent = course;
+    function jumpToCourse(id) {
+      activeFilterCat = 'all';
+      document.querySelectorAll('.enroll-filter-btn').forEach(function (b) {
+        b.className = b.dataset.cat === 'all'
+          ? 'enroll-filter-btn min-h-[36px] px-3.5 py-1.5 rounded-full text-xs font-semibold bg-navy dark:bg-electric text-white transition-all'
+          : 'enroll-filter-btn min-h-[36px] px-3.5 py-1.5 rounded-full text-xs font-semibold bg-electric-ice dark:bg-navy-dark text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10 hover:border-electric transition-all';
+      });
+      selectCourse(id);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    // Mobile & Tablet Drawer Controls
+    function selectFormat(mode) {
+      selectedFormat = mode;
+      const cohortBtn = document.getElementById('format-cohort');
+      const privateBtn = document.getElementById('format-private');
+      const activeCls = 'text-left p-4 rounded-2xl border-2 border-electric bg-electric-ice/70 dark:bg-electric/15 transition-all';
+      const idleCls = 'text-left p-4 rounded-2xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark/70 hover:border-electric/60 transition-all';
+      cohortBtn.className = mode === 'cohort' ? activeCls : idleCls;
+      privateBtn.className = mode === 'private' ? activeCls : idleCls;
+      updateSummaryCard();
+    }
+
+    function selectPlan(plan) {
+      selectedPlan = plan;
+      const fullBtn = document.getElementById('plan-full');
+      const instBtn = document.getElementById('plan-installment');
+      const activeCls = 'text-left p-4 rounded-2xl border-2 border-electric bg-electric-ice/70 dark:bg-electric/15 transition-all';
+      const idleCls = 'text-left p-4 rounded-2xl border border-slate-200 dark:border-white/15 bg-white dark:bg-navy-dark/70 hover:border-electric/60 transition-all';
+      fullBtn.className = plan === 'full' ? activeCls : idleCls;
+      instBtn.className = plan === 'installment' ? activeCls : idleCls;
+      updateSummaryCard();
+    }
+
+    // Highlight Active Stepper Pill (Step 1 -> Step 2 on Submit)
+    function updateStepper(stepNumber) {
+      const p1 = document.getElementById('step-pill-1');
+      const p2 = document.getElementById('step-pill-2');
+      if (stepNumber === 2) {
+        p1.className = 'rounded-2xl p-3.5 sm:p-4 bg-emerald-50 dark:bg-emerald-500/10 border border-emerald-400/50 flex items-center gap-3 transition-all';
+        p1.querySelector('span').className = 'w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-emerald-500 text-white font-display font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0';
+        p1.querySelector('span').textContent = '✓';
+        p2.className = 'rounded-2xl p-3.5 sm:p-4 bg-white dark:bg-navy border-2 border-electric shadow-card flex items-center gap-3 transition-all';
+        p2.querySelector('span').className = 'w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-electric text-white font-display font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0';
+      } else {
+        p1.className = 'rounded-2xl p-3.5 sm:p-4 bg-white dark:bg-navy border-2 border-electric shadow-card flex items-center gap-3 transition-all';
+        p1.querySelector('span').className = 'w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-electric text-white font-display font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0';
+        p1.querySelector('span').textContent = '01';
+        p2.className = 'rounded-2xl p-3.5 sm:p-4 bg-white/80 dark:bg-navy/70 border border-slate-200 dark:border-white/10 flex items-center gap-3 transition-all';
+        p2.querySelector('span').className = 'w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-slate-100 dark:bg-white/10 text-navy dark:text-white font-display font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0';
+      }
+    }
+
+    // Handle Full Enrollment Form Submission
+    function handlePageEnrollSubmit(e) {
+      e.preventDefault();
+      const firstName = document.getElementById('learner-first').value.trim();
+      const lastName = document.getElementById('learner-last').value.trim();
+      const email = document.getElementById('learner-email').value.trim();
+      const phone = document.getElementById('learner-phone').value.trim();
+
+      const course = getSelectedCourse();
+      const dueNow = selectedPlan === 'installment' ? Math.round(course.feeNum / 2) : course.feeNum;
+      const formatText = selectedFormat === 'private' ? '1-on-1 Virtual Mentorship' : 'Live Online Cohort';
+      const planText = selectedPlan === 'installment' ? '2-Part Installment Plan (50% Deposit)' : 'Full Payment (One-time)';
+      const refId = 'MVT-' + Math.floor(100000 + Math.random() * 900000);
+
+      document.getElementById('confirm-ref-badge').textContent = 'REF: ' + refId;
+      document.getElementById('confirm-greeting').textContent =
+        'Thank you, ' + firstName + ' ' + lastName + '! Your online application (' + email + ') has been logged. Complete payment below so we can confirm your Cohort and get you onboarded.';
+      document.getElementById('confirm-course').textContent = course.name + ' (' + course.duration + ')';
+      document.getElementById('confirm-format').textContent = formatText;
+      document.getElementById('confirm-plan').textContent = planText;
+      document.getElementById('confirm-amount').textContent = formatNaira(dueNow);
+
+      const waMsg =
+        'Hello MarvionTech! I just submitted my enrollment form.' +
+        '\nRef: ' + refId +
+        '\nName: ' + firstName + ' ' + lastName +
+        '\nCourse: ' + course.name +
+        '\nFormat: ' + formatText +
+        '\nPlan: ' + planText +
+        '\nAmount Due: ' + formatNaira(dueNow) +
+        '\nEmail: ' + email +
+        '\nPhone: ' + phone +
+        '\nPlease share payment details so I can confirm my Cohort.';
+      document.getElementById('confirm-whatsapp-btn').href = 'https://wa.me/2348000000000?text=' + encodeURIComponent(waMsg);
+
+      document.getElementById('full-enroll-form').classList.add('hidden');
+      document.getElementById('payment-confirmation-card').classList.remove('hidden');
+      updateStepper(2);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function resetEnrollmentForm() {
+      document.getElementById('payment-confirmation-card').classList.add('hidden');
+      document.getElementById('full-enroll-form').classList.remove('hidden');
+      updateStepper(1);
+    }
+
+    // Pre-select Course from URL Query Parameter (?course=data or ?course=Data%20Analysis)
+    function applyCourseFromUrl() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const q = (params.get('course') || '').trim().toLowerCase();
+        if (!q) return;
+        const match = COURSES.find(function (c) {
+          return c.id === q || c.name.toLowerCase() === q;
+        });
+        if (match) selectedCourseId = match.id;
+      } catch (err) {
+        // Ignore URL parsing issues
+      }
+    }
+
+    // Mobile Drawer Controls
     function closeMobileMenu() {
       const menu = document.getElementById('mobile-menu');
       const btn = document.getElementById('mobile-menu-btn');
@@ -1361,7 +1142,7 @@
       document.getElementById('menu-icon-close').classList.add('hidden');
     }
 
-    // Modals & Submissions (Zero alert/confirm + Safe Body Scroll Lock)
+    // Modals (Guide + Maintained Help/Legal Modals)
     function setBodyScrollLock(locked) {
       document.body.style.overflow = locked ? 'hidden' : '';
     }
@@ -1408,66 +1189,23 @@
       e.target.reset();
     }
 
-    // Scroll Reveal Observer & Reading Progress Bar
-    function initMotionEffects() {
-      if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              observer.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.1 });
-
-        document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(function (el) {
-          observer.observe(el);
-        });
-      } else {
-        document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(function (el) {
-          el.classList.add('is-visible');
-        });
-      }
-
-      window.addEventListener('scroll', function () {
-        const scrollTop = window.scrollY;
-        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-        const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
-        document.getElementById('scroll-progress').style.width = pct + '%';
-        document.getElementById('site-header').classList.toggle('shadow-soft', scrollTop > 20);
-      }, { passive: true });
-    }
-
     // Boot Application
     document.addEventListener('DOMContentLoaded', function () {
       try {
         applyBase64Logos();
-        renderHeroPreview('ai');
-        renderCourses();
-        renderSteps();
-        renderFaqs();
-        initMotionEffects();
+        applyCourseFromUrl();
+        renderSelectableCourses();
+        updateSummaryCard();
 
-        // Hero Preview Tab Switching
-        document.querySelectorAll('.preview-tab').forEach(function (btn) {
+        // Course Filter Buttons inside Enrollment Form
+        document.querySelectorAll('.enroll-filter-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
-            document.querySelectorAll('.preview-tab').forEach(function (b) {
-              b.className = 'preview-tab px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold bg-white/10 text-slate-200 hover:bg-white/20 transition-all text-center';
+            document.querySelectorAll('.enroll-filter-btn').forEach(function (b) {
+              b.className = 'enroll-filter-btn min-h-[36px] px-3.5 py-1.5 rounded-full text-xs font-semibold bg-electric-ice dark:bg-navy-dark text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10 hover:border-electric transition-all';
             });
-            btn.className = 'preview-tab px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold bg-electric text-white transition-all text-center';
-            renderHeroPreview(btn.dataset.preview);
-          });
-        });
-
-        // Course Category Filter Switching
-        document.querySelectorAll('.filter-btn').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            document.querySelectorAll('.filter-btn').forEach(function (b) {
-              b.className = 'filter-btn min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-navy text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/15 hover:border-electric transition-all';
-            });
-            btn.className = 'filter-btn min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-navy dark:bg-electric text-white transition-all';
-            currentCategory = btn.dataset.cat;
-            renderCourses();
+            btn.className = 'enroll-filter-btn min-h-[36px] px-3.5 py-1.5 rounded-full text-xs font-semibold bg-navy dark:bg-electric text-white transition-all';
+            activeFilterCat = btn.dataset.cat;
+            renderSelectableCourses();
           });
         });
 
@@ -1480,12 +1218,20 @@
           document.getElementById('menu-icon-close').classList.toggle('hidden', !open);
         });
 
-        // Automatically Close Drawer on Resize to Laptop View
         window.addEventListener('resize', function () {
           if (window.innerWidth >= 1024) closeMobileMenu();
         });
 
-        // Escape Key Closes All Open Modals & Mobile Drawer
+        // Reading Progress Bar & Header Shadow
+        window.addEventListener('scroll', function () {
+          const scrollTop = window.scrollY;
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+          document.getElementById('scroll-progress').style.width = pct + '%';
+          document.getElementById('site-header').classList.toggle('shadow-soft', scrollTop > 20);
+        }, { passive: true });
+
+        // Escape Key Closes Modals & Drawer
         document.addEventListener('keydown', function (e) {
           if (e.key === 'Escape') {
             closeModal('guide-modal');
@@ -1494,7 +1240,7 @@
           }
         });
       } catch (err) {
-        console.error('MarvionTech boot error:', err);
+        console.error('MarvionTech enroll page error:', err);
       }
     });
   </script>
