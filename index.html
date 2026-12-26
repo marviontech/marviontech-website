@@ -795,9 +795,9 @@
           <h4 class="font-display font-bold text-white text-xs sm:text-sm uppercase tracking-wider">Help</h4>
           <ul class="space-y-2 text-sm text-slate-400">
             <li><button onclick="openHelpModal('about')" class="hover:text-electric-bright transition-colors text-left">About MarvionTech</button></li>
-            <li><button onclick="openHelpModal('terms')" class="hover:text-electric-bright transition-colors text-left">Terms of Service</button></li>
-            <li><button onclick="openHelpModal('privacy')" class="hover:text-electric-bright transition-colors text-left">Privacy Policy</button></li>
-            <li><button onclick="openHelpModal('refund')" class="hover:text-electric-bright transition-colors text-left">Refund Policy</button></li>
+            <li><a href="https://marviontech.org/terms" class="hover:text-electric-bright transition-colors">Terms of Service</a></li>
+            <li><a href="https://marviontech.org/privacy" class="hover:text-electric-bright transition-colors">Privacy Policy</a></li>
+            <li><a href="https://marviontech.org/refund" class="hover:text-electric-bright transition-colors">Refund Policy</a></li>
           </ul>
         </div>
 
@@ -860,7 +860,7 @@
   </div>
 
   <!-- ======================================================================= -->
-  <!-- 15. HELP / LEGAL INFO MODAL (About, Terms, Privacy, Refund)             -->
+  <!-- 15. HELP / LEGAL INFO MODAL (About MarvionTech)                         -->
   <!-- ======================================================================= -->
   <div id="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-modal-title" class="modal-backdrop fixed inset-0 z-50 bg-navy-deeper/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4" onclick="backdropClose(event, 'help-modal')">
     <div class="modal-dialog bg-white dark:bg-navy rounded-3xl max-w-2xl w-full p-5 sm:p-8 shadow-2xl border border-transparent dark:border-white/15 relative max-h-[86dvh] overflow-y-auto">
@@ -1140,7 +1140,7 @@
       }
     ];
 
-    // 5. Help Section Documents (About, Terms, Privacy, Refund)
+    // 5. Help Modal Document (About MarvionTech)
     const HELP_DOCS = {
       about: {
         tag: 'About Us',
@@ -1149,33 +1149,6 @@
           'MarvionTech is a 100% online technology and digital skills academy founded on three guiding principles: Innovate, Build, and Elevate.',
           'We bridge the gap between theoretical learning and modern digital work by delivering mentor-led, live virtual courses across Artificial Intelligence, Data Analysis, AI Automation, Social Media Management, Virtual Assistance, Graphics Design, and Video Editing.',
           'Our commitment is straightforward: give learners from every background clear instruction, hands-on portfolio projects, and supportive virtual communities so they can thrive in the global remote economy.'
-        ]
-      },
-      terms: {
-        tag: 'Legal Policy',
-        title: 'Terms of Service',
-        paragraphs: [
-          'By enrolling in any MarvionTech online course or using marviontech.org, you agree to abide by our learner code of conduct, academic integrity standards, and course participation guidelines.',
-          'All curriculum materials, live session recordings, templates, and project frameworks shared within your cohort are intended strictly for personal educational use and may not be resold or redistributed publicly.',
-          'Learners are responsible for ensuring stable internet access and completing scheduled installment payments on time to maintain uninterrupted access to live cohort classes and certification.'
-        ]
-      },
-      privacy: {
-        tag: 'Data Protection',
-        title: 'Privacy Policy',
-        paragraphs: [
-          'MarvionTech respects your privacy and collects only the information necessary to process your enrollment, confirm your cohort placement, and share course schedules—such as your name, email address, and WhatsApp contact.',
-          'We never sell, rent, or trade your personal information to third-party marketers. Communication from MarvionTech is limited to course updates, cohort onboarding, and requested syllabus guides.',
-          'You may request an update or removal of your personal contact details at any time by writing to support@marviontech.org.'
-        ]
-      },
-      refund: {
-        tag: 'Billing & Tuition',
-        title: 'Refund Policy',
-        paragraphs: [
-          'We want every learner to enroll with full confidence. If your schedule changes before your cohort begins, you may request a full refund or a free deferment to the next cohort up to 7 days before the cohort start date.',
-          'Requests submitted less than 7 days before orientation or within the first 3 days of live classes are eligible for a course transfer or cohort deferral, subject to seat availability.',
-          'Once a learner has completed the first week of live instruction and accessed downloadable cohort toolkits, tuition payments become non-refundable. For assistance, contact support@marviontech.org.'
         ]
       }
     };
